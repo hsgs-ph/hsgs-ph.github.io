@@ -1,6 +1,6 @@
 # Xác minh bản minh chứng AI công khai
 
-Trạng thái: ĐÃ DUYỆT CÔNG BỐ. Ngày đưa bản đã duyệt lên GitHub: 2026-12-16T11:46:19+00:00.
+Trạng thái: ĐÃ CÔNG BỐ VÀ XÁC NHẬN HTTPS. Ngày đưa bản đã duyệt lên GitHub: 2026-12-16T11:46:19+00:00.
 Ngày truy xuất hồ sơ gốc: 2026-12-16T06:58:03.370898+00:00. Ngày chuẩn bị bản công khai: 2026-12-16T08:31:56+00:00.
 
 Thời điểm tạo câu lệnh được trích xuất từ lịch sử tương tác Codex lưu tại máy tính phát triển. Ngày công bố trên GitHub là thời điểm đưa bản minh chứng lên website, không phải ngày tạo câu lệnh gốc.
@@ -31,11 +31,11 @@ TIME_METADATA_BASELINE.json khóa metadata nguồn để đối chiếu. Mọi t
 - PROMPT_LOG_PUBLIC.pdf: bản đọc/in; văn bản có thể xuống dòng theo dàn trang, đối chiếu byte bằng JSON/CSV.
 - DEVELOPMENT_TIMELINE_PUBLIC.pdf: tiến trình theo prompt và giới hạn xác minh.
 - EVIDENCE_INDEX_PUBLIC.json: tập dữ liệu công khai; từng bản ghi tại ../records/.
-- PHU_LUC_IX_LINK_MAPPING.csv: bảng đối chiếu điền Phụ lục IX, URL dự kiến, chưa xác nhận đang hoạt động.
+- PHU_LUC_IX_LINK_MAPPING.csv: bảng đối chiếu điền Phụ lục IX, URL công khai, URL QR và thời điểm kiểm tra HTTPS.
 
 ## URL và QR
 
-Các URL hsgs-ph.github.io/ai-evidence/ là đường dẫn dự kiến, chưa được công bố bởi lần chuẩn bị này. Chỉ tạo QR chính thức sau khi HTTPS trả 200, trang chứa đúng Prompt ID và timestamp nguồn, đồng thời đã ghi ngày công bố thực tế. Không coi URL localhost là đường dẫn dành cho ban giám khảo.
+Đã xác nhận 16 URL HTTPS trả 200 và chứa đúng Prompt ID, timestamp nguồn. Mã QR tại ../qr/ được tạo sau bước xác nhận này. Tệp ../qr/VERIFIED_QR_URLS.json ghi thời điểm kiểm tra và mã băm HTML tại lần xác nhận; HTML có thể thay đổi ở lần xuất bản sau. Đường dẫn công khai chính: https://hsgs-ph.github.io/ai-evidence/.
 
 ## Những minh chứng chưa có
 

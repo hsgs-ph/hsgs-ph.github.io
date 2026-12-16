@@ -1,0 +1,114 @@
+[
+  {
+    "id": "PH-P0002",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0002/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:30.471753+00:00",
+    "htmlSha256": "49166f51619bbdfdb2f9c4d67d15c22b48a745153166497eb2b7fabb261be6c9"
+  },
+  {
+    "id": "PH-P0024",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0024/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:30.912926+00:00",
+    "htmlSha256": "9229b4ee16d9b5fc3f6d9d2342bd710f5b6a0540ad22f33c0a7b375b650fcdc2"
+  },
+  {
+    "id": "PH-P0027",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0027/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:31.337807+00:00",
+    "htmlSha256": "4631c0240038984f504e14300674f043b2d277ebdab75997ade8ddb8e05137ab"
+  },
+  {
+    "id": "PH-P0039",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0039/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:31.752207+00:00",
+    "htmlSha256": "5eff6548876c1a3f7b7538fb81a515b00a11ca5d51fb08003d1f1221d52f2100"
+  },
+  {
+    "id": "PH-P0041",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0041/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:32.184186+00:00",
+    "htmlSha256": "8eaacad9c06a7c16d768df2a1ebc3eb794d0dcca01145e988b5b04c2f011cc6b"
+  },
+  {
+    "id": "PH-P0042",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0042/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:32.627689+00:00",
+    "htmlSha256": "000594fcc988b457954b42b7c80ca2e1bf339bfd342a2dcd9376cd5a8d2fb223"
+  },
+  {
+    "id": "PH-P0043",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0043/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:33.091475+00:00",
+    "htmlSha256": "82ebf9fa4d8a7622edbdbe1e6a0c53dd496c7360ebc3d53f87832bd4b968c3fc"
+  },
+  {
+    "id": "PH-P0045",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0045/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:33.481559+00:00",
+    "htmlSha256": "dcf2eaf5e7644ba5fe4093d6d5101bf3f1b93b98e9dd743e5a333a17237b40cd"
+  },
+  {
+    "id": "PH-P0046",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0046/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:33.912147+00:00",
+    "htmlSha256": "dafc094c051f43a4f494fa586cf3a9cc08d9e108a6b81e7f00f61ce51b13437b"
+  },
+  {
+    "id": "PH-P0047",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0047/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:34.362258+00:00",
+    "htmlSha256": "86a7ee66854eae16dd59539348a7bd50567aba2c8510286a7a3690e020ca883d"
+  },
+  {
+    "id": "PH-P0048",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0048/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:34.737238+00:00",
+    "htmlSha256": "f264a48fb328066bd104418d7a70eed68d23cfb72ff64a10accf731522acc6d3"
+  },
+  {
+    "id": "PH-P0049",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0049/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:35.143784+00:00",
+    "htmlSha256": "0f6050f234bbaec09e06a6c68ec9d2bc8e73b99c8171bb117c8a9c7d527d43b9"
+  },
+  {
+    "id": "PH-P0051",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0051/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:35.539506+00:00",
+    "htmlSha256": "64adbd973a474cf0570cbbcceca652e7090237b08459ac67ff7eac0d5a7078bc"
+  },
+  {
+    "id": "PH-P0052",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0052/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:35.981069+00:00",
+    "htmlSha256": "e53ca9e744844a417462e5687e618eea6e834ddb92b9102401fd12c1c0127958"
+  },
+  {
+    "id": "PH-P0053",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0053/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:36.375178+00:00",
+    "htmlSha256": "859d1f60e945824e5ced83f014c213509afd75f98499e70d2a0e6f7585365382"
+  },
+  {
+    "id": "PH-P0054",
+    "url": "https://hsgs-ph.github.io/ai-evidence/ph-p0054/",
+    "http": 200,
+    "checkedAt": "2026-12-16T11:48:36.794298+00:00",
+    "htmlSha256": "0cdc23371912b2f800895e5cfe4281b7a5f80ee4c3cb747642cf6834f608c8e3"
+  }
+]
