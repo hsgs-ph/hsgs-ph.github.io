@@ -1,0 +1,124 @@
+---
+import Page from '../../layouts/Page.astro';
+import { aiEvidence, aiRecords, documents, evidencePath, vietnamTime, type EvidenceRecord } from '../../utils/aiEvidence';
+import '../../styles/ai-evidence.css';
+
+const featured = documents.filter(doc => doc.kind === 'PDF');
+const shortDate = (value: string | null) => vietnamTime(value).split(' · ')[0];
+const categoryLabels = {
+  pi: 'Raspberry Pi',
+  atmega: 'ATmega128',
+  both: 'Pi + ATmega128',
+  common: 'Website và hồ sơ',
+};
+function categoryOf(record: EvidenceRecord): keyof typeof categoryLabels {
+  const pi = record.groups.includes('Raspberry Pi');
+  const atmega = record.groups.includes('ATmega128');
+  if (pi && atmega) return 'both';
+  if (pi) return 'pi';
+  if (atmega) return 'atmega';
+  return 'common';
+}
+const groups = [
+  { value: '', label: 'Tất cả', count: aiRecords.length },
+  ...Object.entries(categoryLabels).map(([value, label]) => ({
+    value, label, count: aiRecords.filter(record => categoryOf(record) === value).length,
+  })),
+];
+---
+
+<Page title="Minh chứng sử dụng AI" eyebrow="CODEX / NHẬT KÝ PHÁT TRIỂN" description="Tài liệu câu lệnh Codex trong quá trình phát triển hệ thống đo pH, giao diện Raspberry Pi và firmware ATmega128.">
+  <div class="ai-evidence ae-overview">
+    <section class="ae-overview-intro" aria-label="Giới thiệu tài liệu">
+      <div>
+        <p class="ae-overview-lead">Nhật ký câu lệnh Codex trong quá trình phát triển hệ thống đo pH, giao diện Raspberry Pi và firmware ATmega128.</p>
+        <div class="actions">
+          <a class="button primary" href="#prompt-log">Xem câu lệnh <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="#documents">Tài liệu tải xuống <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <aside class="ae-overview-status" aria-label="Trạng thái tài liệu">
+        <span class="ae-badge">{aiEvidence.status === 'published' ? 'Đã công bố' : 'Bản xem trước'}</span>
+        <dl>
+          <dt>Ngày truy xuất</dt><dd>{shortDate(aiEvidence.retrievedAt)}</dd>
+          <dt>Ngày công bố</dt><dd>{aiEvidence.publishedAt ? shortDate(aiEvidence.publishedAt) : 'Chưa công bố'}</dd>
+        </dl>
+      </aside>
+    </section>
+
+    <section id="prompt-log" class="ae-log" aria-labelledby="prompt-heading">
+      <div class="ae-overview-heading">
+        <h2 id="prompt-heading">Nhật ký câu lệnh</h2>
+        <p>Theo thời gian gửi, từ sớm đến muộn.</p>
+      </div>
+      <div class="ae-log-toolbar">
+        <div class="ae-group-tabs" role="group" aria-label="Lọc nhóm câu lệnh">
+          {groups.map(group => <button type="button" data-ai-group={group.value} aria-pressed={group.value === '' ? 'true' : 'false'}>{group.label}<span>{group.count}</span></button>)}
+        </div>
+        <label class="ae-log-search" for="ai-search"><span>Tìm câu lệnh</span><input id="ai-search" type="search" placeholder="Từ khóa, mã câu lệnh, tên tệp…" autocomplete="off" /></label>
+      </div>
+      <p id="ai-result-count" class="ae-muted" role="status" aria-live="polite">{aiRecords.length} câu lệnh</p>
+      <div class="ae-record-grid ae-log-records">
+        {aiRecords.map(record => <article class="ae-record" data-ai-record data-created-at={record.createdAt} data-groups={record.groups.join('|')} data-category={categoryOf(record)} data-search={[record.id, record.title, ...record.promptSegments.map(part => part.text), ...record.relatedFiles.map(file => file.name)].join(' ')}>
+          <div class="ae-record-top"><span class="ae-id">{record.id}</span><div class="ae-tags"><span>{categoryLabels[categoryOf(record)]}</span></div></div>
+          <p class="ae-created-label">NGÀY GỬI CÂU LỆNH</p>
+          <time class="ae-created-card" datetime={record.createdAt}>{vietnamTime(record.createdAt)}</time>
+          <h3><a href={evidencePath(`${record.slug}/`)}>{record.title}</a></h3>
+          {record.purposeAnalysis !== record.title && <p class="ae-muted">{record.purposeAnalysis}</p>}
+          <details class="ae-prompt-preview">
+            <summary>Đọc câu lệnh tại đây</summary>
+            <div class="ae-prompt-preview-body">
+              {record.promptSegments.map(part => <div><p class="ae-excerpt-note">{part.isExcerpt ? 'TRÍCH ĐOẠN' : 'CÂU LỆNH'}{part.redactionCategories.length ? ' · Có thông tin đã che' : ''}</p><pre class="ae-inline-verbatim" tabindex="0" aria-label={`Nội dung ${record.id}`}>{part.text}</pre></div>)}
+            </div>
+          </details>
+          <a class="text-link ae-record-detail" href={evidencePath(`${record.slug}/`)}>Xem đầy đủ và phản hồi Codex <span aria-hidden="true">→</span></a>
+        </article>)}
+      </div>
+      <p id="ai-empty" class="ae-panel" hidden>Không có câu lệnh phù hợp. Hãy thử từ khóa hoặc nhóm khác.</p>
+    </section>
+
+    <section id="documents" class="ae-overview-documents" aria-labelledby="documents-heading">
+      <div class="ae-overview-heading">
+        <h2 id="documents-heading">Tài liệu minh chứng</h2>
+        <p>Bản đọc trực tuyến và các tệp tải xuống.</p>
+      </div>
+      <div class="ae-featured-documents">
+        {featured.map((doc, i) => <a class="ae-featured-document" href={evidencePath(`downloads/${doc.name}`)}>
+          <div class="ae-featured-top"><span class="ae-featured-number">0{i + 1}</span><span class="ae-file-kind">PDF</span></div>
+          <h3>{doc.title}</h3>
+          <p>{doc.name === 'PROMPT_LOG_PUBLIC.pdf' ? 'Câu lệnh, trích phản hồi Codex và thông tin liên quan trong quá trình phát triển.' : 'Các mốc phát triển phần mềm được ghi nhận trong nhật ký câu lệnh.'}</p>
+          <span class="ae-featured-action">Mở tài liệu <span aria-hidden="true">↗</span></span>
+        </a>)}
+      </div>
+    </section>
+
+    <p class="ae-overview-time-note">{aiEvidence.timeTransparencyNote}</p>
+  </div>
+</Page>
+
+<script>
+  const search = document.querySelector<HTMLInputElement>('#ai-search');
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-ai-group]')];
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-ai-record]')];
+  const count = document.querySelector('#ai-result-count');
+  const empty = document.querySelector<HTMLElement>('#ai-empty');
+  let selectedGroup = '';
+  const normalize = (text: string) => text.normalize('NFD').replace(/\p{Diacritic}/gu, '').replace(/[đĐ]/g, 'd').toLocaleLowerCase('vi-VN');
+  function filterRecords() {
+    const query = normalize(search?.value.trim() || '');
+    let visible = 0;
+    for (const card of cards) {
+      const matches = normalize(card.dataset.search || '').includes(query) && (!selectedGroup || card.dataset.category === selectedGroup);
+      card.hidden = !matches;
+      if (matches) visible++;
+    }
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.aiGroup === selectedGroup));
+    if (count) count.textContent = `${visible} / ${cards.length} câu lệnh`;
+    if (empty) empty.hidden = visible !== 0;
+  }
+  search?.addEventListener('input', filterRecords);
+  for (const button of buttons) button.addEventListener('click', () => {
+    selectedGroup = button.dataset.aiGroup || '';
+    filterRecords();
+  });
+</script>

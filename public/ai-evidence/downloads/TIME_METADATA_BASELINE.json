@@ -1,0 +1,150 @@
+{
+  "note": "Gi\u1eef nguy\u00ean timestamp ngu\u1ed3n. Mu\u1ed1n s\u1eeda metadata th\u1eddi gian ph\u1ea3i c\u00f3 l\u00fd do v\u00e0 b\u1ea3n ghi \u0111\u1ed1i chi\u1ebfu trong timeMetadataHistory; kh\u00f4ng thay ng\u00e0y prompt b\u1eb1ng ng\u00e0y build/c\u00f4ng b\u1ed1.",
+  "records": [
+    {
+      "createdAt": "2026-09-14T06:53:50.699Z",
+      "id": "PH-P0002",
+      "jsonlLine1Based": 405,
+      "originalPromptSha256": "22e22e7078a2ce18f471c371a7086dd9ef4d32740cf871592093ab8b65bc3f1f",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a09e60-4b76-7b12-a9b5-b6220ff7b369",
+      "timestampUTCOriginal": "2026-09-14T06:53:50.699Z"
+    },
+    {
+      "createdAt": "2026-09-17T10:13:38.753Z",
+      "id": "PH-P0024",
+      "jsonlLine1Based": 1991,
+      "originalPromptSha256": "ab70e97aa979e1ccf42fb2fed5d382f0ee9a401b25b5140ea8dfd7b992b6f85f",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a09e60-4b76-7b12-a9b5-b6220ff7b369",
+      "timestampUTCOriginal": "2026-09-17T10:13:38.753Z"
+    },
+    {
+      "createdAt": "2026-09-30T15:32:01.100Z",
+      "id": "PH-P0027",
+      "jsonlLine1Based": 79,
+      "originalPromptSha256": "c8870b00cd86ba995f500c7e7f60df84d8edd495f67640706c5e371e83dfb6d8",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a0f2cd-a079-77d1-a3ae-70b01c6425bb",
+      "timestampUTCOriginal": "2026-09-30T15:32:01.100Z"
+    },
+    {
+      "createdAt": "2026-10-28T10:07:58.384Z",
+      "id": "PH-P0039",
+      "jsonlLine1Based": 16,
+      "originalPromptSha256": "d2080c0612aa2d06fc3ec2e64dea429c3e9dc092c35be36f826949edddd827fa",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a181fb-1158-7c93-b678-0ca9ff68c2cf",
+      "timestampUTCOriginal": "2026-10-28T10:07:58.384Z"
+    },
+    {
+      "createdAt": "2026-10-28T10:16:24.640Z",
+      "id": "PH-P0041",
+      "jsonlLine1Based": 83,
+      "originalPromptSha256": "0af8ee6b737370bc46d2ef5b270e5649aafef313c518eb65db45d4052ebf7d1e",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a181fb-1158-7c93-b678-0ca9ff68c2cf",
+      "timestampUTCOriginal": "2026-10-28T10:16:24.640Z"
+    },
+    {
+      "createdAt": "2026-11-05T03:51:24.721Z",
+      "id": "PH-P0042",
+      "jsonlLine1Based": 16,
+      "originalPromptSha256": "783c7c30ebcf7315038173dc80696b7119d8cf535db8c2ee3dd864eb2635e8c6",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2",
+      "timestampUTCOriginal": "2026-11-05T03:51:24.721Z"
+    },
+    {
+      "createdAt": "2026-11-05T04:07:05.664Z",
+      "id": "PH-P0043",
+      "jsonlLine1Based": 113,
+      "originalPromptSha256": "82d5a7cf66675572edccdddf61574cbae5370f94d8bd96d6fbeef5b8835d04ec",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2",
+      "timestampUTCOriginal": "2026-11-05T04:07:05.664Z"
+    },
+    {
+      "createdAt": "2026-11-05T05:50:06.810Z",
+      "id": "PH-P0045",
+      "jsonlLine1Based": 423,
+      "originalPromptSha256": "54c7476a324db3e98247fa7050cf2446c5e213f5a1d4ebc60bf4ef79b6e870ea",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2",
+      "timestampUTCOriginal": "2026-11-05T05:50:06.810Z"
+    },
+    {
+      "createdAt": "2026-11-05T06:09:07.464Z",
+      "id": "PH-P0046",
+      "jsonlLine1Based": 470,
+      "originalPromptSha256": "ee91164dd11eae5dbe9c5ddbd127508521ed47e205fd17f7bda7ce533d8cc729",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2",
+      "timestampUTCOriginal": "2026-11-05T06:09:07.464Z"
+    },
+    {
+      "createdAt": "2026-11-05T06:37:20.319Z",
+      "id": "PH-P0047",
+      "jsonlLine1Based": 525,
+      "originalPromptSha256": "b62f6bffa4ee1091dd406dd550574c10cb7500808fdf51752f55cbd88a81f1a6",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2",
+      "timestampUTCOriginal": "2026-11-05T06:37:20.319Z"
+    },
+    {
+      "createdAt": "2026-11-05T06:59:07.305Z",
+      "id": "PH-P0048",
+      "jsonlLine1Based": 687,
+      "originalPromptSha256": "c2a48e5957e7c4db4bada1da0a5d246344bb69b2488b80636786d6ac3666b758",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2",
+      "timestampUTCOriginal": "2026-11-05T06:59:07.305Z"
+    },
+    {
+      "createdAt": "2026-11-05T09:48:06.294Z",
+      "id": "PH-P0049",
+      "jsonlLine1Based": 890,
+      "originalPromptSha256": "c7390e512e76173daf6f946c883b0b228e2969d8fca156d822d9c09d4740bb3e",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2",
+      "timestampUTCOriginal": "2026-11-05T09:48:06.294Z"
+    },
+    {
+      "createdAt": "2026-11-05T11:34:53.623Z",
+      "id": "PH-P0051",
+      "jsonlLine1Based": 1165,
+      "originalPromptSha256": "1e9fd688485b9a5c56072080bb342f5fc0f17aa7d1d3634e7806af161eb42fdd",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2",
+      "timestampUTCOriginal": "2026-11-05T11:34:53.623Z"
+    },
+    {
+      "createdAt": "2026-11-05T11:41:46.080Z",
+      "id": "PH-P0052",
+      "jsonlLine1Based": 1287,
+      "originalPromptSha256": "d3a3cabed6e49adb77d606356218596ffa0d7f1135f67ecda92ebb8d4e1cdf61",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2",
+      "timestampUTCOriginal": "2026-11-05T11:41:46.080Z"
+    },
+    {
+      "createdAt": "2026-11-05T12:01:08.128Z",
+      "id": "PH-P0053",
+      "jsonlLine1Based": 1425,
+      "originalPromptSha256": "ed06ea366fada5df514f4bffa6b008f179b0c9bb3edd6f03e639f55a5f1321f5",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2",
+      "timestampUTCOriginal": "2026-11-05T12:01:08.128Z"
+    },
+    {
+      "createdAt": "2026-11-05T12:09:01.543Z",
+      "id": "PH-P0054",
+      "jsonlLine1Based": 1500,
+      "originalPromptSha256": "05ed29ee5a07a5404a566cb7f7669922fbcb87f9deaa623b7fde9871be47c19b",
+      "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+      "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2",
+      "timestampUTCOriginal": "2026-11-05T12:09:01.543Z"
+    }
+  ],
+  "schemaVersion": 1
+}

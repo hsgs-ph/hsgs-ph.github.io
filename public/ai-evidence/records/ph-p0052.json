@@ -1,0 +1,94 @@
+{
+  "createdAt": "2026-11-05T11:41:46.080Z",
+  "createdAtVietnam": "2026-11-05T18:41:46.080+07:00",
+  "groups": [
+    "Raspberry Pi"
+  ],
+  "id": "PH-P0052",
+  "preparedAt": "2026-12-16T08:31:56+00:00",
+  "promptSegments": [
+    {
+      "isExcerpt": false,
+      "label": "Th\u00f4ng \u0111i\u1ec7p ng\u01b0\u1eddi d\u00f9ng",
+      "originalSegmentSha256": "d3a3cabed6e49adb77d606356218596ffa0d7f1135f67ecda92ebb8d4e1cdf61",
+      "publicTextSha256": "402a9ea76d9207f94b9a5b713e166763ca9652ff5b95ff64d041b69f756cc7c3",
+      "redactionCategories": [
+        "D\u00d2NG K\u1ebeT N\u1ed0I SSH",
+        "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+      ],
+      "sourceEnd": 2883,
+      "sourceField": "prompt_verbatim",
+      "sourceStart": 0,
+      "text": "# PH STATION \u2014 Ch\u1ec9nh b\u1ed1 c\u1ee5c hi\u1ec3n th\u1ecb Nhi\u1ec7t \u0111\u1ed9 v\u00e0 TDS tr\u00ean TRANG CH\u00cdNH\n\nRaspberry Pi:\n[\u0110\u00c3 CHE: D\u00d2NG K\u1ebeT N\u1ed0I SSH]\n- Th\u01b0 m\u1ee5c \u1ee9ng d\u1ee5ng: `[\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]`\n- \u1ee8ng d\u1ee5ng giao di\u1ec7n: `main.py` / `gui.py`\n\n## M\u1ee5c ti\u00eau\n\n\u1ede **TRANG CH\u00cdNH**, ph\u1ea7n hi\u1ec3n th\u1ecb hi\u1ec7n t\u1ea1i nh\u01b0 sau:\n\n- Ti\u00eau \u0111\u1ec1: `pH HI\u1ec6N T\u1ea0I`\n- Gi\u00e1 tr\u1ecb pH l\u1edbn \u1edf gi\u1eefa: v\u00ed d\u1ee5 `7.92`\n- B\u00ean d\u01b0\u1edbi \u0111ang c\u00f3:\n  - `Nhi\u1ec7t \u0111\u1ed9: 25.8 \u00b0C`\n  - `TDS: 106 ppm`\n  - `ADC: 361.6`\n\n### Y\u00eau c\u1ea7u ch\u1ec9nh giao di\u1ec7n\n\n**Gi\u1eef nguy\u00ean ho\u00e0n to\u00e0n ph\u1ea7n pH hi\u1ec7n t\u1ea1i** v\u00ec b\u1ed1 c\u1ee5c \u0111ang \u0111\u1eb9p:\n\n- `pH HI\u1ec6N T\u1ea0I`\n- s\u1ed1 pH l\u1edbn\n- v\u1ecb tr\u00ed v\u00e0 ki\u1ec3u hi\u1ec3n th\u1ecb pH gi\u1eef nguy\u00ean nh\u01b0 hi\u1ec7n t\u1ea1i\n\n**Gi\u1eef nguy\u00ean ADC** \u1edf ph\u00eda d\u01b0\u1edbi nh\u01b0 hi\u1ec7n t\u1ea1i.\n\n**Ch\u1ec9 ch\u1ec9nh l\u1ea1i 2 d\u00f2ng:**\n\n- `Nhi\u1ec7t \u0111\u1ed9`\n- `TDS`\n\n\u0111\u1ec3 ch\u00fang **c\u00e2n \u0111\u1ed1i, \u0111\u1ec1u, \u0111\u1eb9p v\u00e0 c\u00e2n x\u1ee9ng** h\u01a1n ngay b\u00ean d\u01b0\u1edbi s\u1ed1 pH.\n\n## Y\u00eau c\u1ea7u b\u1ed1 c\u1ee5c chi ti\u1ebft\n\n1. Hai d\u00f2ng `Nhi\u1ec7t \u0111\u1ed9` v\u00e0 `TDS` ph\u1ea3i n\u1eb1m **ngay d\u01b0\u1edbi s\u1ed1 pH l\u1edbn**.\n2. Hai d\u00f2ng n\u00e0y ph\u1ea3i:\n   - c\u00f9ng c\u1ee1 ch\u1eef\n   - c\u00f9ng ki\u1ec3u ch\u1eef\n   - c\u00f9ng kho\u1ea3ng c\u00e1ch d\u00f2ng\n   - c\u0103n ch\u1ec9nh \u0111\u1ec1u nhau\n   - nh\u00ecn c\u00e2n x\u1ee9ng trong kh\u1ed1i b\u00ean tr\u00e1i\n3. Tr\u00ecnh b\u00e0y theo ki\u1ec3u g\u1ecdn, s\u1ea1ch, d\u1ec5 nh\u00ecn.\n4. Kh\u00f4ng \u0111\u1ec3 m\u1ed9t d\u00f2ng d\u00e0i ng\u1eafn l\u1ec7ch nhau g\u00e2y c\u1ea3m gi\u00e1c m\u1ea5t c\u00e2n \u0111\u1ed1i.\n5. N\u00ean c\u0103n gi\u1eefa to\u00e0n b\u1ed9 2 d\u00f2ng theo kh\u1ed1i hi\u1ec3n th\u1ecb pH.\n6. N\u1ebfu c\u1ea7n, c\u00f3 th\u1ec3 chia b\u1ed1 c\u1ee5c th\u00e0nh:\n   - nh\u00e3n b\u00ean tr\u00e1i + gi\u00e1 tr\u1ecb b\u00ean ph\u1ea3i, nh\u01b0ng to\u00e0n kh\u1ed1i v\u1eabn ph\u1ea3i c\u00e2n gi\u1eefa\n   - ho\u1eb7c m\u1ed7i d\u00f2ng c\u0103n gi\u1eefa ho\u00e0n to\u00e0n, mi\u1ec5n nh\u00ecn c\u00e2n \u0111\u1ed1i h\u01a1n hi\u1ec7n t\u1ea1i\n7. `ADC` v\u1eabn \u0111\u1ec3 d\u01b0\u1edbi c\u00f9ng nh\u01b0 hi\u1ec7n t\u1ea1i, kh\u00f4ng c\u1ea7n l\u00e0m to.\n\n## \u01afu ti\u00ean thi\u1ebft k\u1ebf\n\n\u01afu ti\u00ean m\u1ed9t trong hai c\u00e1ch sau, ch\u1ecdn c\u00e1ch n\u00e0o nh\u00ecn \u0111\u1eb9p h\u01a1n tr\u00ean m\u00e0n h\u00ecnh th\u1eadt 800x480:\n\n### Ph\u01b0\u01a1ng \u00e1n A\n\nHai d\u00f2ng c\u0103n gi\u1eefa:\n\n- `Nhi\u1ec7t \u0111\u1ed9: 25.8 \u00b0C`\n- `TDS: 106 ppm`\n\nNh\u01b0ng ph\u1ea3i canh \u0111\u1ec1u chi\u1ec1u r\u1ed9ng nh\u00ecn c\u00e2n \u0111\u1ed1i.\n\n### Ph\u01b0\u01a1ng \u00e1n B\n\nD\u00f9ng 2 c\u1ed9t trong c\u00f9ng m\u1ed9t kh\u1ed1i nh\u1ecf d\u01b0\u1edbi pH:\n\n- c\u1ed9t nh\u00e3n: `Nhi\u1ec7t \u0111\u1ed9`, `TDS`\n- c\u1ed9t gi\u00e1 tr\u1ecb: `25.8 \u00b0C`, `106 ppm`\n\nC\u0103n \u0111\u1ec1u h\u00e0ng ngang v\u00e0 \u0111\u1eb7t to\u00e0n kh\u1ed1i \u1edf gi\u1eefa.\n\n**Ch\u1ecdn ph\u01b0\u01a1ng \u00e1n n\u00e0o \u0111\u1eb9p h\u01a1n tr\u00ean giao di\u1ec7n th\u1ef1c t\u1ebf.**\n\n## R\u00e0ng bu\u1ed9c\n\n- Kh\u00f4ng thay \u0111\u1ed5i s\u1ed1 pH l\u1edbn.\n- Kh\u00f4ng thay \u0111\u1ed5i ti\u00eau \u0111\u1ec1 `pH HI\u1ec6N T\u1ea0I`.\n- Kh\u00f4ng thay \u0111\u1ed5i v\u1ecb tr\u00ed `ADC` ngo\u00e0i vi\u1ec7c d\u1ecbch nh\u1eb9 xu\u1ed1ng n\u1ebfu c\u1ea7n \u0111\u1ec3 gi\u1eef c\u00e2n \u0111\u1ed1i.\n- Kh\u00f4ng thay \u0111\u1ed5i c\u00e1c n\u00fat `\u0110O NGAY`, `D\u1eeaNG`.\n- Kh\u00f4ng thay \u0111\u1ed5i ph\u1ea7n m\u00f4 ph\u1ecfng tr\u1ea1ng th\u00e1i b\u00ean ph\u1ea3i.\n- Kh\u00f4ng thay \u0111\u1ed5i tab \u0111i\u1ec1u h\u01b0\u1edbng ph\u00eda d\u01b0\u1edbi.\n- Kh\u00f4ng thay \u0111\u1ed5i logic nh\u1eadn d\u1eef li\u1ec7u.\n- Kh\u00f4ng thay \u0111\u1ed5i parser ho\u1eb7c storage.\n- Ch\u1ec9 ch\u1ec9nh b\u1ed1 c\u1ee5c/hi\u1ec3n th\u1ecb tr\u00ean **TRANG CH\u00cdNH**.\n\n## Tri\u1ec3n khai\n\n1. \u0110\u1ecdc source hi\u1ec7n t\u1ea1i.\n2. Backup file tr\u01b0\u1edbc khi s\u1eeda.\n3. Ch\u1ec9 s\u1eeda ph\u1ea7n layout/label li\u00ean quan \u1edf `gui.py` ho\u1eb7c file giao di\u1ec7n t\u01b0\u01a1ng \u1ee9ng.\n4. Ki\u1ec3m tra giao di\u1ec7n tr\u00ean k\u00edch th\u01b0\u1edbc 800x480.\n5. \u0110\u1ea3m b\u1ea3o khi gi\u00e1 tr\u1ecb thay \u0111\u1ed5i (v\u00ed d\u1ee5 TDS 5 ppm, 106 ppm, 999 ppm; nhi\u1ec7t \u0111\u1ed9 9.8 \u00b0C, 25.8 \u00b0C, 100.0 \u00b0C) th\u00ec b\u1ed1 c\u1ee5c v\u1eabn c\u00e2n \u0111\u1ed1i.\n6. Kh\u00f4ng m\u1edf GUI th\u1ee9 hai n\u1ebfu kh\u00f4ng c\u1ea7n.\n7. Ki\u1ec3m tra c\u00fa ph\u00e1p b\u1eb1ng `/usr/bin/python3`.\n\n## B\u00e1o c\u00e1o\n\nCho bi\u1ebft:\n\n- file \u0111\u00e3 s\u1eeda\n- ph\u1ea7n n\u00e0o c\u1ee7a layout \u0111\u01b0\u1ee3c ch\u1ec9nh\n- ch\u1ecdn ph\u01b0\u01a1ng \u00e1n A hay B\n- \u0111\u00e3 gi\u1eef nguy\u00ean b\u1ed1 c\u1ee5c pH v\u00e0 ADC nh\u01b0 y\u00eau c\u1ea7u ch\u01b0a\n- \u1ea3nh ch\u1ee5p ho\u1eb7c m\u00f4 t\u1ea3 k\u1ebft qu\u1ea3 cu\u1ed1i c\u00f9ng tr\u00ean TRANG CH\u00cdNH\n"
+    }
+  ],
+  "publicationStatus": "published",
+  "publishedAt": "2026-12-16T11:46:19+00:00",
+  "purposeAnalysis": "Ch\u1ec9nh hai d\u00f2ng nhi\u1ec7t \u0111\u1ed9/TDS tr\u00ean trang ch\u00ednh theo b\u1ed1 c\u1ee5c c\u0169.",
+  "redactionCategories": [
+    "D\u00d2NG K\u1ebeT N\u1ed0I SSH",
+    "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+  ],
+  "relatedFiles": [
+    {
+      "inventoryFileId": "PH-F00581",
+      "inventorySha256": "ac3b06c6c223208e47559580a9e0c8f94aa0f4160fff3479042bae167ad7488b",
+      "inventoryVersionId": "PH-V015",
+      "name": "gui.py",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    }
+  ],
+  "responseKind": "final",
+  "responseSegments": [
+    {
+      "isExcerpt": true,
+      "label": "Tr\u00edch ph\u1ea3n h\u1ed3i Codex trong h\u1ed3 s\u01a1 truy xu\u1ea5t",
+      "originalSegmentSha256": "8213296ec47f395596f3514304a6aaa45a98b3dac972209a01993e7ae2fb3e50",
+      "publicTextSha256": "1afca9d5d79ffd9d87ca82989535aca5b830ccc0fdcde0b8d73f6ab23121054a",
+      "redactionCategories": [
+        "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+      ],
+      "sourceEnd": 1342,
+      "sourceField": "codex_response",
+      "sourceStart": 45,
+      "text": "\u0110\u00e3 tri\u1ec3n khai source l\u00ean Raspberry Pi, kh\u00f4ng d\u1eebng/restart \u1ee9ng d\u1ee5ng v\u00e0 kh\u00f4ng m\u1edf GUI th\u1ee9 hai.\n\n### File \u0111\u00e3 s\u1eeda\n\n- `[\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]`\n- `[\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]`\n- `[\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]`\n- `[\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]`\n\nBackup:\n\n- `[\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]`\n- `[\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]`\n\nHash backup kh\u1edbp source nguy\u00ean b\u1ea3n tr\u01b0\u1edbc khi s\u1eeda.\n\n### TRANG CH\u00cdNH\n\n\u0110\u00e3 ch\u1ecdn ph\u01b0\u01a1ng \u00e1n B:\n\n```text\n         pH HI\u1ec6N T\u1ea0I\n              7.92\n\n       Nhi\u1ec7t \u0111\u1ed9    25.8 \u00b0C\n             TDS    106 ppm\n\n           ADC: 361.6\n```\n\nHai h\u00e0ng d\u00f9ng c\u00f9ng font, chi\u1ec1u r\u1ed9ng c\u1ed9t c\u1ed1 \u0111\u1ecbnh, kho\u1ea3ng c\u00e1ch h\u00e0ng b\u1eb1ng nhau v\u00e0 to\u00e0n kh\u1ed1i \u0111\u01b0\u1ee3c c\u0103n gi\u1eefa. \u0110\u00e3 ki\u1ec3m tra \u0111\u1ecbnh d\u1ea1ng cho:\n\n- Nhi\u1ec7t \u0111\u1ed9: `9.8 \u00b0C`, `25.8 \u00b0C`, `100.0 \u00b0C`\n- TDS: `5 ppm`, `106 ppm`, `999 ppm`\n- Thi\u1ebfu d\u1eef li\u1ec7u: `--`\n\nPh\u1ea7n `pH HI\u1ec6N T\u1ea0I`, s\u1ed1 pH l\u1edbn v\u00e0 c\u00e1ch \u0111\u00f3ng g\u00f3i d\u00f2ng ADC \u0111\u01b0\u1ee3c gi\u1eef nguy\u00ean. Kh\u00f4ng thay \u0111\u1ed5i n\u00fat, tr\u1ea1ng th\u00e1i b\u00ean ph\u1ea3i, thanh \u0111i\u1ec1u h\u01b0\u1edbng ho\u1eb7c logic nh\u1eadn d\u1eef li\u1ec7u.\n\n### Tab D\u1eee LI\u1ec6U v\u00e0 l\u01b0u l\u1ecbch s\u1eed\n\n\u0110\u00e3 b\u1ed5 sung ba bi\u1ec3u \u0111\u1ed3 Canvas x\u1ebfp d\u1ecdc:\n\n1. pH\n2. Nhi\u1ec7t \u0111\u1ed9 \u00b0C\n3. TDS ppm\n\nC\u00e1c bi\u1ec3u \u0111\u1ed3 c\u00f3 tr\u1ee5c Y \u0111\u1ed9c l\u1eadp, d\u00f9ng chung kho\u1ea3ng th\u1eddi gian v\u00e0 c\u00e1c n\u00fat 24 GI\u1edc, 7 NG\u00c0Y, 30 NG\u00c0Y. Khi gi\u1ea3m \u0111i\u1ec3m v\u1ebd, thu\u1eadt to\u00e1n v\u1eabn gi\u1eef c\u1ef1c \u0111\u1ea1i/c\u1ef1c ti\u1ec3u. D\u1eef li\u1ec7u thi\u1ebfu t\u1ea1o kho\u1ea3ng tr\u1ed1ng, kh\u00f4ng n\u1ed1i \u0111\u01b0\u1eddng qua \u0111o\u1ea1n thi\u1ebfu."
+    }
+  ],
+  "responseSource": {
+    "isSharedResponse": false,
+    "responseOriginalLogLine": 1417,
+    "sharedContext": "",
+    "sourceLogFilename": "rollout-2026-11-05T03-51-23-01a1a9d5-2f27-77d3-ad74-40164e2ce4e2.jsonl",
+    "sourcePromptId": "PH-P0052",
+    "sourceUserLine": 1287
+  },
+  "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+  "slug": "ph-p0052",
+  "source": {
+    "attachmentSha256": [],
+    "byteOffset0Based": 3572726,
+    "jsonlLine1Based": 1287,
+    "logFilename": "rollout-2026-11-05T03-51-23-01a1a9d5-2f27-77d3-ad74-40164e2ce4e2.jsonl",
+    "originalEvidenceManifestSha256": "021911adffb7b774979f46122275cd9ba8f4ca1d7f5c13b337882655bc081f4f",
+    "originalPromptSha256": "d3a3cabed6e49adb77d606356218596ffa0d7f1135f67ecda92ebb8d4e1cdf61",
+    "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2"
+  },
+  "timeMetadataHistory": [
+    {
+      "after": "2026-12-16T11:46:19+00:00",
+      "before": null,
+      "changedAt": "2026-12-16T11:46:19+00:00",
+      "field": "publishedAt",
+      "reason": "C\u00f4ng b\u1ed1 b\u1ea3n \u0111\u00e3 \u0111\u01b0\u1ee3c ng\u01b0\u1eddi d\u00f9ng duy\u1ec7t; gi\u1eef nguy\u00ean to\u00e0n b\u1ed9 th\u1eddi gian ngu\u1ed3n.",
+      "sourceReference": "Ph\u00ea duy\u1ec7t c\u00f4ng b\u1ed1 trong phi\u00ean l\u00e0m vi\u1ec7c ng\u00e0y 16/12/2026."
+    }
+  ],
+  "timestampUTCOriginal": "2026-11-05T11:41:46.080Z",
+  "title": "C\u1ea3i ti\u1ebfn b\u1ed1 c\u1ee5c nhi\u1ec7t \u0111\u1ed9 v\u00e0 TDS tr\u00ean trang ch\u00ednh",
+  "verificationLimits": [
+    "\u0110\u00e2y l\u00e0 b\u1ea3n c\u00f4ng khai \u0111\u00e3 ch\u1ecdn l\u1ecdc v\u00e0 c\u00f3 th\u1ec3 l\u01b0\u1ee3c b\u1ecf th\u00f4ng tin ri\u00eang t\u01b0; b\u1ea3n g\u1ed1c \u0111\u01b0\u1ee3c gi\u1eef ri\u00eang.",
+    "Ph\u1ea3n h\u1ed3i Codex l\u00e0 n\u1ed9i dung l\u1ecbch s\u1eed, kh\u00f4ng ph\u1ea3i ki\u1ec3m th\u1eed \u0111\u01b0\u1ee3c th\u1ef1c hi\u1ec7n l\u1ea1i khi c\u00f4ng b\u1ed1.",
+    "SHA-256 th\u00f4ng \u0111i\u1ec7p g\u1ed1c d\u00f9ng \u0111\u1ec3 \u0111\u1ed1i chi\u1ebfu h\u1ed3 s\u01a1 ri\u00eang; kh\u00f4ng kh\u1eb3ng \u0111\u1ecbnh b\u1ea3n c\u00f4ng khai \u0111\u00e3 l\u01b0\u1ee3c b\u1ecf c\u00f3 c\u00f9ng n\u1ed9i dung byte.",
+    "Ng\u01b0\u1eddi d\u00f9ng c\u00f2n ph\u1ea3n h\u1ed3i v\u1ec1 b\u1ed1 c\u1ee5c t\u1ea1i PH-P0054; ch\u01b0a t\u00ecm th\u1ea5y ph\u1ea3n h\u1ed3i final ti\u1ebfp theo trong h\u1ed3 s\u01a1. Kh\u00f4ng tuy\u00ean b\u1ed1 m\u1ecdi thay \u0111\u1ed5i \u0111\u00e3 \u0111\u01b0\u1ee3c nghi\u1ec7m thu tr\u00ean giao di\u1ec7n \u0111ang ch\u1ea1y."
+  ]
+}

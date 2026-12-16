@@ -1,0 +1,168 @@
+{
+  "createdAt": "2026-09-14T06:53:50.699Z",
+  "createdAtVietnam": "2026-09-14T13:53:50.699+07:00",
+  "groups": [
+    "C\u00f4ng vi\u1ec7c chung"
+  ],
+  "id": "PH-P0002",
+  "preparedAt": "2026-12-16T08:31:56+00:00",
+  "promptSegments": [
+    {
+      "isExcerpt": false,
+      "label": "Th\u00f4ng \u0111i\u1ec7p ng\u01b0\u1eddi d\u00f9ng",
+      "originalSegmentSha256": "22e22e7078a2ce18f471c371a7086dd9ef4d32740cf871592093ab8b65bc3f1f",
+      "publicTextSha256": "22e22e7078a2ce18f471c371a7086dd9ef4d32740cf871592093ab8b65bc3f1f",
+      "redactionCategories": [],
+      "sourceEnd": 876,
+      "sourceField": "prompt_verbatim",
+      "sourceStart": 0,
+      "text": "t\u00f4i mu\u1ed1n hi\u1ec7n t\u1ea5t c\u1ea3 nh\u1eadt k\u00fd \u1edf d\u1ea1ng sumamay l\u00ean tab nh\u1eadt k\u00fd, khi m\u1edf b\u00e0i vi\u1ebft s\u1ebd c\u00f3 c\u00e2y th\u01b0 m\u1ee5c ch\u1ee9a to\u00e0n b\u1ed9 c\u00e1c nh\u1eadt k\u00fd b\u00ean tay ph\u1ea3i, b\u00ean tr\u00e1i l\u00e0 m\u1ee5c l\u1ee5c c\u1ee7a b\u00e0i nh\u1ea5t k\u00fd\nHo\u00e0n to\u00e0n t\u01b0\u01a1ng t\u1ef1 cho m\u1ee5c th\u00ed nghi\u1ec7m, ngh\u0129a l\u00e0 m\u1ed7i m\u1ed9t th\u00ed nghi\u1ec7m khi \u0111\u1ecdc to\u00e0n b\u00e0i th\u00ec c\u00f3 c\u1ea5u tr\u00fac nh\u01b0 tr\u00ean\nTrong th\u01b0 vi\u1ec7n, b\u1ed1 tr\u00ed cho t\u00f4i 2 h\u00e0ng, m\u1ed7i h\u00e0ng 3 video t\u01b0\u01a1ng \u1ee9ng v\u1edbi c\u00e1c m\u1ed1c ch\u00ednh l\u00e0m th\u00ed nghi\u1ec7m, sau n\u00e0y t\u00f4i s\u1ebd c\u1eadp nh\u1eadt \u0111\u01b0\u1eddng d\u1eabn video \u0111\u00e3 upload tr\u00ean youtube\nM\u1ee5c h\u1ec7 th\u1ed1ng s\u1ebd c\u00f3 1 \u1ea3nh b\u00ean tay ph\u1ea3i (ch\u00e8n tr\u1ef1c ti\u1ebfp v\u00e0o m\u1ee5c \"KH\u00d4NG C\u00d3 S\u1ed0 LI\u1ec6U GI\u1ea2\"; \u1ede phi\u00ean b\u1ea3n nguy\u00ean m\u1eabu, b\u1ecf b\u00e0i vi\u1ebft v0.2 ..., thay v\u00e0o \u0111\u00f3 l\u00e0 1 video clip t\u00f4i s\u1ebd ch\u00e8n t\u1eeb youtube.\nM\u1ee5c gi\u1edbi thi\u1ec7u, c\u00f3 ch\u1ed7 \u0111\u1ec3 t\u00f4i ch\u00e8n 2 \u1ea3nh 3x4 c\u1ee7a 2 b\u1ea1n, ngay d\u01b0\u1edbi \u1ea3nh l\u00e0 t\u00ean, l\u1edbp h\u1ecdc 2 b\u1ea1n (b\u1ed1 c\u1ee5c c\u00e2n x\u1ee9ng, ch\u1ed7 \"C\u1ea6N C\u1eacP NH\u1eacT\")\nTrang ch\u1ee7, \u1ea3nh m\u00f4 h\u00ecnh nguy\u00ean m\u1eabu trang tr\u00ed l\u1ea1i khung, \u0111\u1ec3 t\u00f4i \u0111\u01b0a \u1ea3nh nguy\u00ean m\u1eabu v\u00e0o\nS\u1eeda \u1edf local, ch\u01b0a \u0111\u1ea9y l\u00ean github\n\n\n"
+    }
+  ],
+  "publicationStatus": "published",
+  "publishedAt": "2026-12-16T11:46:19+00:00",
+  "purposeAnalysis": "Thi\u1ebft k\u1ebf nh\u1eadt k\u00fd, th\u00ed nghi\u1ec7m v\u00e0 th\u01b0 vi\u1ec7n website",
+  "redactionCategories": [
+    "IP N\u1ed8I B\u1ed8",
+    "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+  ],
+  "relatedFiles": [
+    {
+      "inventoryFileId": null,
+      "inventorySha256": null,
+      "inventoryVersionId": null,
+      "name": "Figure.astro",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": null,
+      "inventorySha256": null,
+      "inventoryVersionId": null,
+      "name": "ReadingLayout.astro",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": null,
+      "inventorySha256": null,
+      "inventoryVersionId": null,
+      "name": "YouTube.astro",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": null,
+      "inventorySha256": null,
+      "inventoryVersionId": null,
+      "name": "Page.astro",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": null,
+      "inventorySha256": null,
+      "inventoryVersionId": null,
+      "name": "SiteFooter.astro",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": null,
+      "inventorySha256": null,
+      "inventoryVersionId": null,
+      "name": "SiteHeader.astro",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00363",
+      "inventorySha256": "fd66eebfa4d19291b289b924274fd58594f5ddbf14e37cd984671190ef16de9b",
+      "inventoryVersionId": "PH-V019",
+      "name": "README.md",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00383",
+      "inventorySha256": "dd141c49ee11e7162746e6569052bfc8ff7a7253c00f21d4aceb97781010b093",
+      "inventoryVersionId": "PH-V019",
+      "name": "siteMedia.ts",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00386",
+      "inventorySha256": "356ee9cd60beb3946d3b5bca2d01b46233640be722ae8d27e59b9f52d321302d",
+      "inventoryVersionId": "PH-V019",
+      "name": "about.astro",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00389",
+      "inventorySha256": "003e2b8864b86696b654940d5212a8822ce08ce7ee6106d8f778c24991cad078",
+      "inventoryVersionId": "PH-V019",
+      "name": "index.astro",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00390",
+      "inventorySha256": "68927d6a3bd2d93a0ed6c71a9901e754f93dd24f2bfbd25eff69cc486c60d9d8",
+      "inventoryVersionId": "PH-V019",
+      "name": "journal.astro",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00391",
+      "inventorySha256": "1f18cd05c711afff991534dd14c0e5bb5b5c9d99509468e96b2b1fa6fa7025fc",
+      "inventoryVersionId": "PH-V019",
+      "name": "library.astro",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    }
+  ],
+  "responseKind": "final",
+  "responseSegments": [
+    {
+      "isExcerpt": true,
+      "label": "Tr\u00edch ph\u1ea3n h\u1ed3i Codex trong h\u1ed3 s\u01a1 truy xu\u1ea5t",
+      "originalSegmentSha256": "94ad98357c027a43e2c253822574084969f3be3ef3eeef5ae91aa84dcb7db18e",
+      "publicTextSha256": "33c037403c65c9ca9696e77f514ff148d9f1cc5f908fcda450d0997e6508fa63",
+      "redactionCategories": [
+        "IP N\u1ed8I B\u1ed8",
+        "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+      ],
+      "sourceEnd": 1534,
+      "sourceField": "codex_response",
+      "sourceStart": 44,
+      "text": "\u0110\u00e3 ho\u00e0n t\u1ea5t t\u1ea1i local tr\u00ean nh\u00e1nh `feature/library-ui-refresh`.\n\nC\u00e1c thay \u0111\u1ed5i ch\u00ednh:\n\n- Tab Nh\u1eadt k\u00fd hi\u1ec3n th\u1ecb summary c\u1ee7a to\u00e0n b\u1ed9 34 b\u00e0i. B\u00e0i draft v\u1eabn gi\u1eef nguy\u00ean `draft: true` v\u00e0 c\u00f3 nh\u00e3n \u201cCh\u01b0a c\u00f4ng b\u1ed1\u201d.\n- Trang \u0111\u1ecdc Nh\u1eadt k\u00fd c\u00f3 m\u1ee5c l\u1ee5c b\u00ean tr\u00e1i, n\u1ed9i dung gi\u1eefa v\u00e0 c\u00e2y 34 b\u00e0i b\u00ean ph\u1ea3i.\n- Trang \u0111\u1ecdc Th\u00ed nghi\u1ec7m c\u00f3 c\u1ea5u tr\u00fac t\u01b0\u01a1ng t\u1ef1, v\u1edbi c\u00e2y 4 th\u00ed nghi\u1ec7m.\n- Th\u01b0 vi\u1ec7n c\u00f3 \u0111\u00fang 6 \u00f4 video, b\u1ed1 c\u1ee5c desktop 3 c\u1ed9t \u00d7 2 h\u00e0ng; video th\u1eadt s\u1ebd t\u1ef1 \u0111i\u1ec1n theo ng\u00e0y nghi\u00ean c\u1ee9u. Kh\u00f4ng c\u00f3 ID/video gi\u1ea3.\n- H\u1ec7 th\u1ed1ng c\u00f3 khung \u1ea3nh trong m\u1ee5c \u201cKH\u00d4NG C\u00d3 S\u1ed0 LI\u1ec6U GI\u1ea2\u201d; b\u00e0i v0.2 kh\u00f4ng c\u00f2n hi\u1ec3n th\u1ecb v\u00e0 \u0111\u01b0\u1ee3c thay b\u1eb1ng khung video nguy\u00ean m\u1eabu.\n- Gi\u1edbi thi\u1ec7u c\u00f3 hai khung \u1ea3nh 3\u00d74 c\u00e2n x\u1ee9ng, k\u00e8m v\u1ecb tr\u00ed t\u00ean v\u00e0 l\u1edbp h\u1ecdc.\n- Trang ch\u1ee7 c\u00f3 khung \u1ea3nh nguy\u00ean m\u1eabu \u0111\u01b0\u1ee3c trang tr\u00ed l\u1ea1i.\n- Tablet/mobile t\u1ef1 chuy\u1ec3n sang 2 ho\u1eb7c 1 c\u1ed9t.\n\nB\u1ea1n c\u1eadp nh\u1eadt \u1ea3nh, th\u00f4ng tin th\u00e0nh vi\u00ean v\u00e0 video nguy\u00ean m\u1eabu t\u1ea1i [siteMedia.ts]([\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]`youtubeVideos`/`youtubeIds` trong c\u00e1c b\u00e0i journal \u0111\u00e3 c\u00f4ng b\u1ed1.\n\nPreview \u0111ang ch\u1ea1y:\n\n- Trang ch\u1ee7: http://[\u0110\u00c3 CHE: IP N\u1ed8I B\u1ed8]:4321/\n- Nh\u1eadt k\u00fd: http://[\u0110\u00c3 CHE: IP N\u1ed8I B\u1ed8]:4321/journal/\n- Th\u01b0 vi\u1ec7n: http://[\u0110\u00c3 CHE: IP N\u1ed8I B\u1ed8]:4321/library/\n- H\u1ec7 th\u1ed1ng: http://[\u0110\u00c3 CHE: IP N\u1ed8I B\u1ed8]:4321/system/\n- Gi\u1edbi thi\u1ec7u: http://[\u0110\u00c3 CHE: IP N\u1ed8I B\u1ed8]:4321/about/\n\nKi\u1ec3m tra:\n\n- Unicode NFC: \u0111\u1ea1t, 74 file.\n- Astro check: 0 l\u1ed7i, 0 c\u1ea3nh b\u00e1o.\n- Build root `/`: \u0111\u1ea1t, 47 trang.\n- Internal links: \u0111\u1ea1t tr\u00ean 48 HTML.\n- HTTP c\u00e1c trang c\u1eadp nh\u1eadt: \u0111\u1ec1u `200`.\n- Checksum to\u00e0n b\u1ed9 n\u1ed9i dung nghi\u00ean c\u1ee9u: kh\u00f4ng \u0111\u1ed5i.\n- `git diff --check`: \u0111\u1ea1t."
+    }
+  ],
+  "responseSource": {
+    "isSharedResponse": false,
+    "responseOriginalLogLine": 569,
+    "sharedContext": "",
+    "sourceLogFilename": "rollout-2026-09-14T05-25-06-01a09e60-4b76-7b12-a9b5-b6220ff7b369.jsonl",
+    "sourcePromptId": "PH-P0002",
+    "sourceUserLine": 405
+  },
+  "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+  "slug": "ph-p0002",
+  "source": {
+    "attachmentSha256": [],
+    "byteOffset0Based": 832996,
+    "jsonlLine1Based": 405,
+    "logFilename": "rollout-2026-09-14T05-25-06-01a09e60-4b76-7b12-a9b5-b6220ff7b369.jsonl",
+    "originalEvidenceManifestSha256": "021911adffb7b774979f46122275cd9ba8f4ca1d7f5c13b337882655bc081f4f",
+    "originalPromptSha256": "22e22e7078a2ce18f471c371a7086dd9ef4d32740cf871592093ab8b65bc3f1f",
+    "sessionId": "01a09e60-4b76-7b12-a9b5-b6220ff7b369"
+  },
+  "timeMetadataHistory": [
+    {
+      "after": "2026-12-16T11:46:19+00:00",
+      "before": null,
+      "changedAt": "2026-12-16T11:46:19+00:00",
+      "field": "publishedAt",
+      "reason": "C\u00f4ng b\u1ed1 b\u1ea3n \u0111\u00e3 \u0111\u01b0\u1ee3c ng\u01b0\u1eddi d\u00f9ng duy\u1ec7t; gi\u1eef nguy\u00ean to\u00e0n b\u1ed9 th\u1eddi gian ngu\u1ed3n.",
+      "sourceReference": "Ph\u00ea duy\u1ec7t c\u00f4ng b\u1ed1 trong phi\u00ean l\u00e0m vi\u1ec7c ng\u00e0y 16/12/2026."
+    }
+  ],
+  "timestampUTCOriginal": "2026-09-14T06:53:50.699Z",
+  "title": "Thi\u1ebft k\u1ebf nh\u1eadt k\u00fd, th\u00ed nghi\u1ec7m v\u00e0 th\u01b0 vi\u1ec7n website",
+  "verificationLimits": [
+    "\u0110\u00e2y l\u00e0 b\u1ea3n c\u00f4ng khai \u0111\u00e3 ch\u1ecdn l\u1ecdc v\u00e0 c\u00f3 th\u1ec3 l\u01b0\u1ee3c b\u1ecf th\u00f4ng tin ri\u00eang t\u01b0; b\u1ea3n g\u1ed1c \u0111\u01b0\u1ee3c gi\u1eef ri\u00eang.",
+    "Ph\u1ea3n h\u1ed3i Codex l\u00e0 n\u1ed9i dung l\u1ecbch s\u1eed, kh\u00f4ng ph\u1ea3i ki\u1ec3m th\u1eed \u0111\u01b0\u1ee3c th\u1ef1c hi\u1ec7n l\u1ea1i khi c\u00f4ng b\u1ed1.",
+    "SHA-256 th\u00f4ng \u0111i\u1ec7p g\u1ed1c d\u00f9ng \u0111\u1ec3 \u0111\u1ed1i chi\u1ebfu h\u1ed3 s\u01a1 ri\u00eang; kh\u00f4ng kh\u1eb3ng \u0111\u1ecbnh b\u1ea3n c\u00f4ng khai \u0111\u00e3 l\u01b0\u1ee3c b\u1ecf c\u00f3 c\u00f9ng n\u1ed9i dung byte."
+  ]
+}

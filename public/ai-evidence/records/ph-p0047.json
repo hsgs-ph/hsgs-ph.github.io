@@ -1,0 +1,125 @@
+{
+  "createdAt": "2026-11-05T06:37:20.319Z",
+  "createdAtVietnam": "2026-11-05T13:37:20.319+07:00",
+  "groups": [
+    "ATmega128"
+  ],
+  "id": "PH-P0047",
+  "preparedAt": "2026-12-16T08:31:56+00:00",
+  "promptSegments": [
+    {
+      "isExcerpt": false,
+      "label": "N\u1ed9i dung t\u1ec7p ng\u01b0\u1eddi d\u00f9ng \u0111\u00ednh k\u00e8m",
+      "originalSegmentSha256": "4d71259766e32657d4cb73e6e60e60283c6b25adf2da3e18711ad3708fc65b93",
+      "publicTextSha256": "020c15aa245cc6aa5e0b4e2cd74caa5ac5d1571ad05c4b9d14680aaa3ba1500c",
+      "redactionCategories": [
+        "D\u00d2NG K\u1ebeT N\u1ed0I SSH",
+        "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+      ],
+      "sourceEnd": 6654,
+      "sourceField": "attachment_verbatim",
+      "sourceStart": 0,
+      "text": "# PH STATION \u2014 Chuy\u1ec3n DS18B20 sang PD2 v\u00e0 c\u1ea3i thi\u1ec7n \u0111\u1ed9 tin c\u1eady ph\u00e9p \u0111o nhi\u1ec7t \u0111\u1ed9\r\n\r\n## 1. Th\u00f4ng tin d\u1ef1 \u00e1n\r\n\r\nFirmware Windows:\r\n`[\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]`\r\n\r\n- Project: `1.prj`\r\n- Entry point: `1.c`\r\n- Vi \u0111i\u1ec1u khi\u1ec3n: ATmega128, 8 MHz\r\n- Compiler: CodeVisionAVR 4.07\r\n- C\u00e1c file li\u00ean quan: `define.c`, `init.c`, `ds18b20.c`, `tds.c`, `1.c`\r\n\r\nRaspberry Pi:\r\n[\u0110\u00c3 CHE: D\u00d2NG K\u1ebeT N\u1ed0I SSH]\r\n- \u1ee8ng d\u1ee5ng: `[\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]`\r\n- \u0110ang ch\u1ea1y REAL mode v\u1edbi nRF24L01.\r\n\r\n## 2. Y\u00eau c\u1ea7u quan tr\u1ecdng nh\u1ea5t: x\u00e1c \u0111\u1ecbnh ch\u00ednh x\u00e1c ch\u00e2n D2\r\n\r\n**T\u00f4i x\u00e1c nh\u1eadn d\u00e2y DATA c\u1ee7a DS18B20 \u0111\u01b0\u1ee3c n\u1ed1i v\u00e0o D2, t\u1ee9c PD2 c\u1ee7a ATmega128.**\r\n\r\nFirmware tr\u01b0\u1edbc \u0111\u00e2y \u0111ang c\u1ea5u h\u00ecnh:\r\n\r\n```c\r\n#define DS18B20_PIN_NUMBER 1\r\n```\r\n\r\nY\u00eau c\u1ea7u chuy\u1ec3n th\u00e0nh:\r\n\r\n```c\r\n#define DS18B20_PIN_NUMBER 2\r\n```\r\n\r\nTuy nhi\u00ean, kh\u00f4ng ch\u1ec9 thay h\u1eb1ng s\u1ed1 r\u1ed3i k\u1ebft th\u00fac.\r\n\r\nH\u00e3y ki\u1ec3m tra to\u00e0n b\u1ed9 driver `ds18b20.c` \u0111\u1ec3 b\u1ea3o \u0111\u1ea3m:\r\n\r\n1. D2 th\u1ef1c s\u1ef1 \u0111\u01b0\u1ee3c \u00e1nh x\u1ea1 v\u00e0o **PD2 (PORTD.2 / PIND.2 / DDRD.2)**.\r\n2. Kh\u00f4ng nh\u1ea7m PD2 v\u1edbi ch\u00e2n v\u1eadt l\u00fd s\u1ed1 2 c\u1ee7a IC ho\u1eb7c Arduino digital pin D2.\r\n3. Khi truy\u1ec1n m\u1ee9c LOW:\r\n   - DDRD bit 2 \u0111\u01b0\u1ee3c c\u1ea5u h\u00ecnh output.\r\n   - PORTD bit 2 k\u00e9o xu\u1ed1ng LOW.\r\n4. Khi nh\u1ea3 bus:\r\n   - Chuy\u1ec3n DDRD bit 2 th\u00e0nh input.\r\n   - Kh\u00f4ng ch\u1ee7 \u0111\u1ed9ng xu\u1ea5t HIGH l\u00ean \u0111\u01b0\u1eddng 1-Wire.\r\n5. \u0110\u1ecdc presence v\u00e0 d\u1eef li\u1ec7u t\u1eeb PIND bit 2.\r\n6. Ki\u1ec3m tra `init.c`, c\u00e1c module kh\u00e1c v\u00e0 ch\u1ee9c n\u0103ng INT2 \u0111\u1ec3 b\u1ea3o \u0111\u1ea3m PD2 kh\u00f4ng b\u1ecb s\u1eed d\u1ee5ng ho\u1eb7c ghi \u0111\u00e8.\r\n7. X\u00e1c nh\u1eadn ch\u00e2n PD2 kh\u00f4ng b\u1ecb c\u1ea5u h\u00ecnh l\u1ea1i trong qu\u00e1 tr\u00ecnh ch\u1ea1y.\r\n\r\nN\u1ebfu k\u00fd hi\u1ec7u D2 tr\u00ean bo m\u1ea1ch kh\u00f4ng t\u01b0\u01a1ng \u1ee9ng PD2 c\u1ee7a ATmega128, ph\u1ea3i b\u00e1o r\u00f5 s\u1ef1 kh\u00e1c bi\u1ec7t v\u00e0 y\u00eau c\u1ea7u \u0111\u1ed1i chi\u1ebfu s\u01a1 \u0111\u1ed3 bo m\u1ea1ch, kh\u00f4ng t\u1ef1 \u0111o\u00e1n.\r\n\r\nGi\u1eef c\u01a1 ch\u1ebf \u0111i\u1ec7n tr\u1edf k\u00e9o l\u00ean ngo\u00e0i 4,7 k\u03a9 t\u1eeb DATA t\u1edbi VDD.\r\n\r\n## 3. \u0110o DS18B20 ba l\u1ea7n \u0111\u1ed9c l\u1eadp\r\n\r\nFirmware hi\u1ec7n ch\u1ec9 th\u1ef1c hi\u1ec7n m\u1ed9t l\u1ea7n chuy\u1ec3n \u0111\u1ed5i v\u00e0 \u0111\u1ecdc nhi\u1ec7t \u0111\u1ed9 sau kho\u1ea3ng 750 ms.\r\n\r\nT\u00f4i mu\u1ed1n th\u1ef1c hi\u1ec7n **3 ph\u00e9p \u0111o nhi\u1ec7t \u0111\u1ed9 \u0111\u1ed9c l\u1eadp trong c\u00f9ng c\u1eeda s\u1ed5 10 gi\u00e2y**, kh\u00f4ng k\u00e9o d\u00e0i chu tr\u00ecnh.\r\n\r\nM\u1ed7i l\u1ea7n ph\u1ea3i th\u1ef1c hi\u1ec7n:\r\n\r\n1. Reset bus 1-Wire.\r\n2. Ki\u1ec3m tra presence.\r\n3. G\u1eedi `Skip ROM (0xCC)` n\u1ebfu h\u1ec7 th\u1ed1ng ch\u1ec9 c\u00f3 m\u1ed9t DS18B20 tr\u00ean bus.\r\n4. G\u1eedi `Convert T (0x44)`.\r\n5. \u0110\u1ee3i th\u1eddi gian chuy\u1ec3n \u0111\u1ed5i ph\u00f9 h\u1ee3p \u0111\u1ed9 ph\u00e2n gi\u1ea3i, t\u1ed1i \u0111a 750 ms \u1edf 12-bit.\r\n6. Reset bus v\u00e0 ki\u1ec3m tra presence l\u1ea7n n\u1eefa.\r\n7. G\u1eedi l\u1ec7nh \u0111\u1ecdc scratchpad `0xBE`.\r\n8. \u0110\u1ecdc d\u1eef li\u1ec7u nhi\u1ec7t \u0111\u1ed9.\r\n9. Ki\u1ec3m tra CRC.\r\n10. Ki\u1ec3m tra ph\u1ea1m vi \u221255 \u0111\u1ebfn +125\u00b0C v\u00e0 t\u00ednh h\u1ee3p l\u1ec7 c\u1ee7a conversion.\r\n\r\nKh\u00f4ng \u0111\u01b0\u1ee3c ch\u1ec9 \u0111\u1ecdc l\u1ea1i c\u00f9ng m\u1ed9t scratchpad ba l\u1ea7n r\u1ed3i g\u1ecdi l\u00e0 ba ph\u00e9p \u0111o.\r\n\r\n### Th\u1eddi gian d\u1ef1 ki\u1ebfn\r\n\r\n- L\u1ea7n 1: 0\u20130,8 gi\u00e2y.\r\n- L\u1ea7n 2: 1\u20131,8 gi\u00e2y.\r\n- L\u1ea7n 3: 2\u20132,8 gi\u00e2y.\r\n- Sau \u0111\u00f3 ch\u1ed1t nhi\u1ec7t \u0111\u1ed9.\r\n- T\u1ed5ng th\u1eddi gian \u0111o c\u1ea3m bi\u1ebfn v\u1eabn gi\u1eef nguy\u00ean 10 gi\u00e2y.\r\n\r\nTri\u1ec3n khai b\u1eb1ng state machine/timer kh\u00f4ng blocking. Kh\u00f4ng s\u1eed d\u1ee5ng `delay_ms(750)` l\u00e0m treo v\u00f2ng l\u1eb7p ch\u00ednh.\r\n\r\n## 4. Thu\u1eadt to\u00e1n x\u00e1c \u0111\u1ecbnh nhi\u1ec7t \u0111\u1ed9 h\u1ee3p l\u1ec7\r\n\r\nL\u01b0u t\u1ed1i \u0111a 3 k\u1ebft qu\u1ea3 nhi\u1ec7t \u0111\u1ed9 c\u00f9ng tr\u1ea1ng th\u00e1i l\u1ed7i.\r\n\r\nQuy t\u1eafc:\r\n\r\n- 3 m\u1eabu h\u1ee3p l\u1ec7 v\u00e0 nh\u1ea5t qu\u00e1n: l\u1ea5y trung v\u1ecb.\r\n- 2 m\u1eabu h\u1ee3p l\u1ec7, sai l\u1ec7ch kh\u00f4ng qu\u00e1 1,0\u00b0C: l\u1ea5y trung b\u00ecnh hai m\u1eabu.\r\n- Ch\u1ec9 1 m\u1eabu h\u1ee3p l\u1ec7: ch\u01b0a ch\u1ea5p nh\u1eadn k\u1ebft qu\u1ea3.\r\n- Kh\u00f4ng c\u00f3 m\u1eabu h\u1ee3p l\u1ec7: `temperature_valid=0`.\r\n- C\u00e1c m\u1eabu h\u1ee3p l\u1ec7 nh\u01b0ng sai l\u1ec7ch b\u1ea5t th\u01b0\u1eddng: \u0111\u00e1nh d\u1ea5u kh\u00f4ng tin c\u1eady.\r\n\r\nKh\u00f4ng \u0111\u01b0\u1ee3c m\u1eb7c \u0111\u1ecbnh nhi\u1ec7t \u0111\u1ed9 b\u1eb1ng 0\u00b0C khi ch\u01b0a \u0111\u1ecdc \u0111\u01b0\u1ee3c c\u1ea3m bi\u1ebfn.\r\n\r\nKh\u00f4ng t\u1ef1 \u0111\u1ed9ng coi m\u1ecdi k\u1ebft qu\u1ea3 0\u00b0C l\u00e0 l\u1ed7i, v\u00ec 0\u00b0C l\u00e0 nhi\u1ec7t \u0111\u1ed9 h\u1ee3p l\u1ec7.\r\n\r\nKi\u1ec3m tra tr\u01b0\u1eddng h\u1ee3p gi\u00e1 tr\u1ecb kh\u1edfi \u0111\u1ed9ng 85\u00b0C c\u1ee7a DS18B20; ph\u00e2n bi\u1ec7t conversion ch\u01b0a ho\u00e0n t\u1ea5t v\u1edbi k\u1ebft qu\u1ea3 \u0111o th\u1ef1c, tr\u00e1nh t\u1eeb ch\u1ed1i v\u00f4 \u0111i\u1ec1u ki\u1ec7n m\u1ecdi gi\u00e1 tr\u1ecb 85\u00b0C.\r\n\r\nGi\u1eef ki\u1ec3u d\u1eef li\u1ec7u nhi\u1ec7t \u0111\u1ed9 c\u00f3 d\u1ea5u \u0111\u1ec3 x\u1eed l\u00fd \u0111\u00fang nhi\u1ec7t \u0111\u1ed9 \u00e2m.\r\n\r\n## 5. Gi\u1eef nguy\u00ean ph\u00e9p \u0111o TDS\r\n\r\nModule: DFRobot Gravity Analog TDS SEN0244.\r\n\r\n- TDS: ADC0/PF0.\r\n- pH: ADC7/PF7.\r\n- ADC reference: AVCC.\r\n- `TDS_VREF_MV=5000UL` hi\u1ec7n t\u1ea1i, kh\u00f4ng t\u1ef1 \u0111\u1ed5i khi ch\u01b0a c\u00f3 s\u1ed1 \u0111o AVCC th\u1ef1c.\r\n- 30 m\u1eabu ADC, m\u1ed7i 40 ms.\r\n- L\u1ecdc trung v\u1ecb.\r\n- C\u00f4ng th\u1ee9c b\u00f9 nhi\u1ec7t SEN0244.\r\n\r\nTrong khi DS18B20 th\u1ef1c hi\u1ec7n 3 ph\u00e9p \u0111o, TDS v\u1eabn ti\u1ebfp t\u1ee5c l\u1ea5y m\u1eabu ADC0 theo l\u1ecbch hi\u1ec7n t\u1ea1i.\r\n\r\nSau khi ch\u1ed1t nhi\u1ec7t \u0111\u1ed9 h\u1ee3p l\u1ec7, s\u1eed d\u1ee5ng nhi\u1ec7t \u0111\u1ed9 \u0111\u00f3 \u0111\u1ec3 b\u00f9 nhi\u1ec7t TDS.\r\n\r\nGi\u1eef ch\u00ednh s\u00e1ch hi\u1ec7n t\u1ea1i: n\u1ebfu nhi\u1ec7t \u0111\u1ed9 kh\u00f4ng h\u1ee3p l\u1ec7, TDS tr\u1ea3 `X`, kh\u00f4ng t\u1ef1 s\u1eed d\u1ee5ng nhi\u1ec7t \u0111\u1ed9 m\u1eb7c \u0111\u1ecbnh 25\u00b0C.\r\n\r\nKh\u00f4ng thay \u0111\u1ed5i c\u00f4ng th\u1ee9c ho\u1eb7c gi\u1edbi h\u1ea1n \u0111o TDS trong nhi\u1ec7m v\u1ee5 n\u00e0y.\r\n\r\n## 6. Ki\u1ec3m tra RESULT\r\n\r\nGi\u1eef \u0111\u1ecbnh d\u1ea1ng:\r\n\r\n```text\r\nR,ph_x100,adc1,adc2,adc3,adc4,adc5,temp_x100,tds_ppm\r\n```\r\n\r\nY\u00eau c\u1ea7u:\r\n\r\n- Nhi\u1ec7t \u0111\u1ed9 h\u1ee3p l\u1ec7 \u0111\u01b0\u1ee3c g\u1eedi \u0111\u00fang \u0111\u01a1n v\u1ecb `\u00b0C \u00d7 100`.\r\n- Kh\u00f4ng h\u1ee3p l\u1ec7 tr\u1ea3 `X`.\r\n- TDS h\u1ee3p l\u1ec7 tr\u1ea3 s\u1ed1 ppm.\r\n- Kh\u00f4ng h\u1ee3p l\u1ec7 tr\u1ea3 `X`.\r\n- Kh\u00f4ng v\u00f4 t\u00ecnh g\u1eedi `0,0` do bi\u1ebfn ch\u01b0a kh\u1edfi t\u1ea1o ho\u1eb7c l\u1ed7i chuy\u1ec3n ki\u1ec3u.\r\n- C\u00e1c c\u1edd k\u1ebft qu\u1ea3 kh\u00f4ng b\u1ecb reset tr\u01b0\u1edbc khi Pi l\u1ea5y RESULT.\r\n- Gi\u1eef nguy\u00ean gi\u1edbi h\u1ea1n b\u1ea3n tin v\u00e0 c\u00e1ch truy\u1ec1n RF hi\u1ec7n t\u1ea1i.\r\n\r\n## 7. B\u1ed5 sung ch\u1ea9n \u0111o\u00e1n n\u1ed9i b\u1ed9\r\n\r\nKi\u1ec3m tra kh\u1ea3 n\u0103ng ghi nh\u1eadn c\u00e1c th\u00f4ng tin:\r\n\r\n- S\u1ed1 ph\u00e9p \u0111o DS18B20 \u0111\u00e3 th\u1ef1c hi\u1ec7n.\r\n- S\u1ed1 m\u1eabu nhi\u1ec7t \u0111\u1ed9 h\u1ee3p l\u1ec7.\r\n- Gi\u00e1 tr\u1ecb t\u1eebng m\u1eabu.\r\n- Presence th\u1ea5t b\u1ea1i bao nhi\u00eau l\u1ea7n.\r\n- CRC th\u1ea5t b\u1ea1i bao nhi\u00eau l\u1ea7n.\r\n- Nhi\u1ec7t \u0111\u1ed9 cu\u1ed1i c\u00f9ng \u0111\u01b0\u1ee3c ch\u1ecdn.\r\n- Gi\u00e1 tr\u1ecb `temperature_valid`.\r\n- Gi\u00e1 tr\u1ecb `tds_valid`.\r\n\r\n\u01afu ti\u00ean s\u1eed d\u1ee5ng c\u01a1 ch\u1ebf debug hi\u1ec7n c\u00f3, kh\u00f4ng l\u00e0m thay \u0111\u1ed5i giao th\u1ee9c RF production ho\u1eb7c k\u00edch th\u01b0\u1edbc RESULT.\r\n\r\nN\u1ebfu kh\u00f4ng th\u1ec3 b\u1ed5 sung log ch\u1ea1y th\u1ef1c t\u1ebf m\u1ed9t c\u00e1ch an to\u00e0n, h\u00e3y cung c\u1ea5p c\u00e1ch ki\u1ec3m tra c\u00e1c bi\u1ebfn b\u1eb1ng debugger, kh\u00f4ng t\u1ef1 m\u1edf r\u1ed9ng protocol.\r\n\r\n## 8. B\u1ea3o to\u00e0n h\u1ec7 th\u1ed1ng hi\u1ec7n t\u1ea1i\r\n\r\nTUY\u1ec6T \u0110\u1ed0I KH\u00d4NG thay \u0111\u1ed5i:\r\n\r\n- Thu\u1eadt to\u00e1n pH.\r\n- Hi\u1ec7u chu\u1ea9n pH v\u00e0 EEPROM.\r\n- Ch\u00e2n ADC7.\r\n- Motor 1, 2, 3, 4 v\u00e0 5.\r\n- PWM, chi\u1ec1u quay v\u00e0 gi\u1edbi h\u1ea1n h\u00e0nh tr\u00ecnh.\r\n- \u0110i\u1ec1u khi\u1ec3n RF nRF24L01.\r\n- Logic x\u1ea3 v\u00e0 r\u1eeda \u0111i\u1ec7n c\u1ef1c.\r\n- C\u00e1c ch\u1ee9c n\u0103ng tr\u00ean Raspberry Pi.\r\n- L\u1ecbch \u0111o, Dropbox v\u00e0 autostart.\r\n\r\nGi\u1eef chu tr\u00ecnh:\r\n\r\nN\u01b0\u1edbc \u0111\u1ea7y \u2192 \u0111o DS18B20/TDS t\u1ed5ng c\u1ed9ng 10 gi\u00e2y \u2192 h\u1ea1 \u0111i\u1ec7n c\u1ef1c \u2192 \u0111o pH \u2192 x\u1ea3 ch\u1edd 5 gi\u00e2y \u2192 r\u1eeda 10 gi\u00e2y \u2192 v\u1ec1 bu\u1ed3ng d\u01b0\u1ee1ng.\r\n\r\nL\u1ed7i pH = 0 s\u1ebd x\u1eed l\u00fd ri\u00eang. Kh\u00f4ng s\u1eeda trong l\u1ea7n n\u00e0y.\r\n\r\n## 9. Tri\u1ec3n khai v\u00e0 ki\u1ec3m tra\r\n\r\n1. \u0110\u1ecdc v\u00e0 ph\u00e2n t\u00edch source hi\u1ec7n t\u1ea1i.\r\n2. Backup tr\u01b0\u1edbc khi s\u1eeda.\r\n3. Ch\u1ec9 s\u1eeda c\u00e1c file c\u1ea7n thi\u1ebft.\r\n4. Ki\u1ec3m tra ch\u00ednh x\u00e1c \u00e1nh x\u1ea1 PD2 trong driver.\r\n5. Ki\u1ec3m tra l\u1ecbch ba conversion \u0111\u1ed9c l\u1eadp.\r\n6. Ki\u1ec3m tra c\u00e1c nh\u00e1nh presence/CRC failure.\r\n7. Ki\u1ec3m tra tr\u01b0\u1eddng h\u1ee3p 0\u00b0C, nhi\u1ec7t \u0111\u1ed9 \u00e2m v\u00e0 85\u00b0C.\r\n8. Ki\u1ec3m tra kh\u00f4ng l\u00e0m gi\u00e1n \u0111o\u1ea1n `nrf_service()` v\u00e0 state machine.\r\n9. Build All b\u1eb1ng CodeVisionAVR 4.07.\r\n10. B\u00e1o c\u00e1o error, warning, Flash, RAM v\u00e0 SHA-256 HEX m\u1edbi.\r\n\r\n**Ch\u01b0a n\u1ea1p ATmega128. Kh\u00f4ng restart Raspberry Pi.**\r\n\r\n## 10. B\u00e1o c\u00e1o cu\u1ed1i c\u00f9ng\r\n\r\nC\u1ea7n b\u00e1o c\u00e1o c\u1ee5 th\u1ec3:\r\n\r\n1. \u0110\u00e3 x\u00e1c nh\u1eadn DS18B20 d\u00f9ng PD2 b\u1eb1ng c\u00e1ch n\u00e0o?\r\n2. Driver \u0111ang truy c\u1eadp \u0111\u00fang PORTD/PIND/DDRD bit 2 ch\u01b0a?\r\n3. C\u00e1c h\u00e0m ho\u1eb7c interrupt kh\u00e1c c\u00f3 xung \u0111\u1ed9t PD2 kh\u00f4ng?\r\n4. \u0110\u00e3 th\u1ef1c hi\u1ec7n \u0111\u1ee7 ba l\u1ea7n chuy\u1ec3n \u0111\u1ed5i \u0111\u1ed9c l\u1eadp ch\u01b0a?\r\n5. K\u1ebft qu\u1ea3 \u0111\u01b0\u1ee3c ch\u1ed1t theo thu\u1eadt to\u00e1n n\u00e0o?\r\n6. TDS c\u00f3 ti\u1ebfp t\u1ee5c l\u1ea5y m\u1eabu song song kh\u00f4ng?\r\n7. Build All c\u00f3 th\u00e0nh c\u00f4ng kh\u00f4ng?\r\n8. HEX m\u1edbi n\u1eb1m \u1edf \u0111\u00e2u?\r\n9. C\u00e1c ki\u1ec3m tra ph\u1ea7n c\u1ee9ng c\u00f2n c\u1ea7n th\u1ef1c hi\u1ec7n l\u00e0 g\u00ec?\r\n\r\n\u01afu ti\u00ean \u0111\u1ed9 tin c\u1eady c\u1ee7a ph\u00e9p \u0111o DS18B20, gi\u1eef nguy\u00ean t\u1ed5ng th\u1eddi gian chu tr\u00ecnh v\u00e0 kh\u00f4ng l\u00e0m \u1ea3nh h\u01b0\u1edfng \u0111\u1ebfn c\u00e1c ch\u1ee9c n\u0103ng \u0111\u00e3 ch\u1ea1y \u1ed5n \u0111\u1ecbnh."
+    }
+  ],
+  "publicationStatus": "published",
+  "publishedAt": "2026-12-16T11:46:19+00:00",
+  "purposeAnalysis": "Chuy\u1ec3n DS18B20 sang PD2, t\u0103ng \u0111\u1ed9 tin c\u1eady ph\u00e9p \u0111o ba m\u1eabu.",
+  "redactionCategories": [
+    "D\u00d2NG K\u1ebeT N\u1ed0I SSH",
+    "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+  ],
+  "relatedFiles": [
+    {
+      "inventoryFileId": "PH-F00037",
+      "inventorySha256": "01f303a5f3ca5a086256cb822c818a999e71cfeee97b71fd9f7f7b9d5460815f",
+      "inventoryVersionId": "PH-V010",
+      "name": "define.c",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00044",
+      "inventorySha256": "a852950434a7878fcd389f6f205c80e3ec2d24b35f6ccf022921b7ed3d2dd58c",
+      "inventoryVersionId": "PH-V010",
+      "name": "init.c",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00041",
+      "inventorySha256": "92c3115310ae978a4c818f1dc2cc63946e00e75b17410fd3a356f85f8ef15939",
+      "inventoryVersionId": "PH-V010",
+      "name": "ds18b20.c",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00023",
+      "inventorySha256": "293cdc32e0cd2c161b23fda83ceb038e250c92daf502d3c4b7e94a09c689cd4a",
+      "inventoryVersionId": "PH-V010",
+      "name": "1.c",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00114",
+      "inventorySha256": "ee5fd2cf114ba6d6cf1a2e6c4eef85eacb88a5a20cd1a195b7bb8ca99e6437ce",
+      "inventoryVersionId": "PH-V010",
+      "name": "1_ds18b20_pd2_3sample_candidate.hex",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    }
+  ],
+  "responseKind": "final",
+  "responseSegments": [
+    {
+      "isExcerpt": true,
+      "label": "Tr\u00edch ph\u1ea3n h\u1ed3i Codex trong h\u1ed3 s\u01a1 truy xu\u1ea5t",
+      "originalSegmentSha256": "57a9bbfc9a021cce759aa3e2cc23c65e3f9713f36d6420491ee58a43e456e158",
+      "publicTextSha256": "ce3d8e07644de0da2c2359bed18c2db1f6f567bc1121d5af313c5e45a504cd4f",
+      "redactionCategories": [
+        "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+      ],
+      "sourceEnd": 1520,
+      "sourceField": "codex_response",
+      "sourceStart": 44,
+      "text": "\u0110\u00e3 ho\u00e0n t\u1ea5t s\u1eeda source v\u00e0 Build All b\u1ea3n \u1ee9ng vi\u00ean. Kh\u00f4ng n\u1ea1p MCU, kh\u00f4ng \u0111\u1ee5ng Raspberry Pi, pH ho\u1eb7c c\u00e1c ch\u1ee9c n\u0103ng ngo\u00e0i ph\u1ea1m vi.\n\n## K\u1ebft qu\u1ea3 ch\u00ednh\n\n- DS18B20 \u0111\u01b0\u1ee3c \u00e1nh x\u1ea1 \u0111\u00fang t\u1edbi `PIND.2 / PORTD.2 / DDRD.2`.\n- Source tr\u01b0\u1edbc khi s\u1eeda \u0111\u00e3 ch\u1ecdn pin PD2, nh\u01b0ng driver c\u0169 ch\u1ec9 \u0111o m\u1ed9t l\u1ea7n v\u00e0 c\u00f2n d\u00f9ng pull-up n\u1ed9i. B\u1ea3n m\u1edbi s\u1eeda c\u01a1 ch\u1ebf bus v\u00e0 th\u00eam ba ph\u00e9p \u0111o \u0111\u1ed9c l\u1eadp.\n- Ba l\u1ea7n chuy\u1ec3n \u0111\u1ed5i b\u1eaft \u0111\u1ea7u kho\u1ea3ng 0, 1 v\u00e0 2 gi\u00e2y; m\u1ed7i l\u1ea7n \u0111\u1ecdc sau t\u1ed1i thi\u1ec3u 750 ms.\n- Kh\u00f4ng c\u00f3 `delay_ms(750)`; TDS ti\u1ebfp t\u1ee5c l\u1ea5y m\u1eabu trong c\u1eeda s\u1ed5 10 gi\u00e2y.\n- Build All b\u1eb1ng CodeVisionAVR 4.07: **0 errors, 0 warnings**.\n- `1.hex` c\u0169 \u0111\u01b0\u1ee3c gi\u1eef nguy\u00ean; HEX m\u1edbi l\u01b0u d\u01b0\u1edbi t\u00ean ri\u00eang.\n- Kh\u00f4ng c\u00f3 b\u1eb1ng ch\u1ee9ng firmware m\u1edbi \u0111ang ch\u1ea1y tr\u00ean MCU v\u00ec ch\u01b0a flash/Verify/Read Flash.\n\n## File \u0111\u00e3 s\u1eeda\n\n- [define.c]([\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]\n  - PD2, ba m\u1eabu, kho\u1ea3ng c\u00e1ch 1 gi\u00e2y, ng\u01b0\u1ee1ng nh\u1ea5t qu\u00e1n 1,00\u00b0C.\n  - Gi\u1eef `TDS_VREF_MV = 5000`.\n\n- [init.c]([\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]\n  - PD2 kh\u1edfi t\u1ea1o \u1edf input.\n  - `PORTD.2=0`, kh\u00f4ng b\u1eadt pull-up n\u1ed9i.\n\n- [ds18b20.c]([\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]\n  - Drive LOW b\u1eb1ng `PORT=0`, sau \u0111\u00f3 DDR output.\n  - Release b\u1eb1ng `PORT=0`, sau \u0111\u00f3 DDR input; kh\u00f4ng ch\u1ee7 \u0111\u1ed9ng drive HIGH.\n  - Presence, conversion-complete, scratchpad CRC v\u00e0 ki\u1ec3m tra \u221255\u2026125\u00b0C cho t\u1eebng l\u1ea7n \u0111o.\n  - Ch\u1ecdn median c\u1ee7a ba m\u1eabu ho\u1eb7c trung b\u00ecnh hai m\u1eabu nh\u1ea5t qu\u00e1n.\n  - M\u1ed9t m\u1eabu h\u1ee3p l\u1ec7, kh\u00f4ng m\u1eabu h\u1ee3p l\u1ec7 ho\u1eb7c m\u1eabu l\u1ec7ch qu\u00e1 1\u00b0C \u0111\u1ec1u tr\u1ea3 invalid.\n  - `0\u00b0C`, nhi\u1ec7t \u0111\u1ed9 \u00e2m v\u00e0 `85\u00b0C` sau m\u1ed9t conversion \u0111\u00e3 ho\u00e0n t\u1ea5t \u0111\u1ec1u c\u00f3 th\u1ec3 h\u1ee3p l\u1ec7."
+    }
+  ],
+  "responseSource": {
+    "isSharedResponse": false,
+    "responseOriginalLogLine": 680,
+    "sharedContext": "",
+    "sourceLogFilename": "rollout-2026-11-05T03-51-23-01a1a9d5-2f27-77d3-ad74-40164e2ce4e2.jsonl",
+    "sourcePromptId": "PH-P0047",
+    "sourceUserLine": 525
+  },
+  "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+  "slug": "ph-p0047",
+  "source": {
+    "attachmentSha256": [
+      "4d71259766e32657d4cb73e6e60e60283c6b25adf2da3e18711ad3708fc65b93"
+    ],
+    "byteOffset0Based": 1519351,
+    "jsonlLine1Based": 525,
+    "logFilename": "rollout-2026-11-05T03-51-23-01a1a9d5-2f27-77d3-ad74-40164e2ce4e2.jsonl",
+    "originalEvidenceManifestSha256": "021911adffb7b774979f46122275cd9ba8f4ca1d7f5c13b337882655bc081f4f",
+    "originalPromptSha256": "b62f6bffa4ee1091dd406dd550574c10cb7500808fdf51752f55cbd88a81f1a6",
+    "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2"
+  },
+  "timeMetadataHistory": [
+    {
+      "after": "2026-12-16T11:46:19+00:00",
+      "before": null,
+      "changedAt": "2026-12-16T11:46:19+00:00",
+      "field": "publishedAt",
+      "reason": "C\u00f4ng b\u1ed1 b\u1ea3n \u0111\u00e3 \u0111\u01b0\u1ee3c ng\u01b0\u1eddi d\u00f9ng duy\u1ec7t; gi\u1eef nguy\u00ean to\u00e0n b\u1ed9 th\u1eddi gian ngu\u1ed3n.",
+      "sourceReference": "Ph\u00ea duy\u1ec7t c\u00f4ng b\u1ed1 trong phi\u00ean l\u00e0m vi\u1ec7c ng\u00e0y 16/12/2026."
+    }
+  ],
+  "timestampUTCOriginal": "2026-11-05T06:37:20.319Z",
+  "title": "C\u1ea3i ti\u1ebfn ph\u00e9p \u0111o DS18B20 tr\u00ean PD2",
+  "verificationLimits": [
+    "\u0110\u00e2y l\u00e0 b\u1ea3n c\u00f4ng khai \u0111\u00e3 ch\u1ecdn l\u1ecdc v\u00e0 c\u00f3 th\u1ec3 l\u01b0\u1ee3c b\u1ecf th\u00f4ng tin ri\u00eang t\u01b0; b\u1ea3n g\u1ed1c \u0111\u01b0\u1ee3c gi\u1eef ri\u00eang.",
+    "Ph\u1ea3n h\u1ed3i Codex l\u00e0 n\u1ed9i dung l\u1ecbch s\u1eed, kh\u00f4ng ph\u1ea3i ki\u1ec3m th\u1eed \u0111\u01b0\u1ee3c th\u1ef1c hi\u1ec7n l\u1ea1i khi c\u00f4ng b\u1ed1.",
+    "SHA-256 th\u00f4ng \u0111i\u1ec7p g\u1ed1c d\u00f9ng \u0111\u1ec3 \u0111\u1ed1i chi\u1ebfu h\u1ed3 s\u01a1 ri\u00eang; kh\u00f4ng kh\u1eb3ng \u0111\u1ecbnh b\u1ea3n c\u00f4ng khai \u0111\u00e3 l\u01b0\u1ee3c b\u1ecf c\u00f3 c\u00f9ng n\u1ed9i dung byte.",
+    "Th\u1eddi gian g\u1ed1c l\u00e0 th\u1eddi \u0111i\u1ec3m user message d\u1eabn t\u1ec7p \u0111\u00ednh k\u00e8m trong JSONL. N\u1ed9i dung tr\u00edch l\u1ea5y t\u1eeb b\u1ea3n t\u1ec7p c\u00f2n l\u01b0u l\u00fac truy xu\u1ea5t; ch\u01b0a x\u00e1c nh\u1eadn t\u1ec7p kh\u00f4ng b\u1ecb s\u1eeda sau l\u1ea7n g\u1eedi.",
+    "K\u1ebft qu\u1ea3 build/HEX kh\u00f4ng t\u1ef1 ch\u1ee9ng minh n\u1ed9i dung Flash ho\u1eb7c ho\u1ea1t \u0111\u1ed9ng th\u1ef1c t\u1ebf c\u1ee7a ATmega128."
+  ]
+}

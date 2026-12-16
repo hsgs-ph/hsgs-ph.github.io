@@ -1,0 +1,69 @@
+---
+import Page from '../../layouts/Page.astro';
+import { aiEvidence, aiRecords, evidencePath, vietnamTime, type EvidenceRecord } from '../../utils/aiEvidence';
+import '../../styles/ai-evidence.css';
+export function getStaticPaths() {
+  return aiRecords.map(record => ({ params: { slug: record.slug }, props: { record } }));
+}
+const { record } = Astro.props as { record: EvidenceRecord };
+const position = aiRecords.findIndex(item => item.id === record.id);
+const previous = aiRecords[position - 1];
+const next = aiRecords[position + 1];
+const recordHash = aiEvidence.recordFileSha256[record.id as keyof typeof aiEvidence.recordFileSha256];
+---
+
+<Page title={`${record.id} · ${record.title}`} eyebrow="MINH CHỨNG AI / CÂU LỆNH GỐC" description={`${record.title}. Thời gian gốc ${record.timestampUTCOriginal}; bản công khai đã chọn lọc, kèm nguồn và giới hạn xác minh.`}>
+  <article class="ai-evidence" data-prompt-id={record.id}>
+    <a class="text-link" href={evidencePath()}>← Toàn bộ minh chứng AI</a>
+    <section class="ae-date-hero" aria-label="Thời gian tạo câu lệnh">
+      <div><p class="ae-created-label">NGÀY VÀ GIỜ TẠO CÂU LỆNH GỐC</p><time class="ae-created-hero" datetime={record.createdAt}>{vietnamTime(record.createdAt)}</time><p class="ae-utc">UTC nguyên bản: <code>{record.timestampUTCOriginal || 'Không xác định'}</code></p></div>
+      <span class="ae-badge">{record.publicationStatus === 'published' ? 'Đã công bố' : 'Chờ duyệt · Chưa công bố'}</span>
+    </section>
+    <div class="ae-tags">{record.groups.map(group => <span>{group}</span>)}</div>
+    <p class="ae-lead">{record.purposeAnalysis}</p>
+    <aside class="ae-time-note"><p>{aiEvidence.timeTransparencyNote}</p></aside>
+
+    <div class="ae-detail-layout">
+      <div class="ae-transcript">
+        <section class="ae-section" aria-labelledby="prompt-heading">
+          <h2 id="prompt-heading">Nội dung người dùng gửi</h2>
+          <p class="ae-muted">Bản công khai đã chọn lọc. Các đoạn trích và vị trí lược bỏ được đánh dấu; không viết lại nội dung thành prompt mới.</p>
+          {record.promptSegments.map((part, i) => <section class="ae-text-block"><h3>{i + 1}. {part.label}</h3><p class="ae-excerpt-note">{part.isExcerpt ? 'TRÍCH ĐOẠN TỪ NỘI DUNG GỐC' : 'BẢN CÔNG KHAI TỪ NỘI DUNG GỐC'}{part.redactionCategories.length ? ' · Có phần đã che' : ''}</p><pre class="ae-verbatim">{part.text}</pre></section>)}
+        </section>
+
+        <section class="ae-section" aria-labelledby="response-heading">
+          <h2 id="response-heading">Phản hồi Codex liên quan</h2>
+          <p class="ae-muted">Trích từ lịch sử đã truy xuất. Những câu báo build, PASS hoặc chẩn đoán dưới đây là lời ghi của Codex, không phải kết quả được chạy lại trong lần chuẩn bị bản công khai.</p>
+          {record.responseKind !== 'final' && <aside class="ae-time-note"><p>Không tìm thấy phản hồi final tiếp theo trong hồ sơ. Phần dưới (nếu có) chỉ là phản hồi tiến độ; chưa có căn cứ tuyên bố yêu cầu đã hoàn tất.</p></aside>}
+          {record.responseSource?.isSharedResponse && <aside class="ae-time-note"><p>{record.responseSource.sharedContext}</p>{aiRecords.some(item => item.id === record.responseSource?.sourcePromptId) && <p><a class="text-link" href={evidencePath(`${record.responseSource.sourcePromptId.toLowerCase()}/`)}>Xem bản ghi {record.responseSource.sourcePromptId} →</a></p>}<p>Không gán phản hồi tổng hợp là final riêng ngay sau bản ghi đang xem.</p></aside>}
+          {record.responseSegments.length ? record.responseSegments.map(part => <section class="ae-text-block"><p class="ae-excerpt-note">{record.responseKind === 'final' ? 'TRÍCH PHẢN HỒI CODEX' : 'TRÍCH PHẢN HỒI TIẾN ĐỘ CODEX'} · {part.redactionCategories.length ? 'Có phần đã che' : 'Nội dung đã chọn lọc'}</p><pre class="ae-verbatim response">{part.text}</pre></section>) : <div class="ae-panel"><p>Chưa có phản hồi được xác minh để trích dẫn cho lượt này.</p></div>}
+        </section>
+
+        <section class="ae-section" aria-labelledby="files-heading"><h2 id="files-heading">Tệp chương trình liên quan</h2><p class="ae-muted">Chỉ nêu tên và mã kiểm kê, không công bố mã nguồn riêng tư. Bản hiện có có thể đã thay đổi ở lượt cải tiến sau.</p>
+          {record.relatedFiles.length ? <ul class="ae-files">{record.relatedFiles.map(file => <li><code>{file.name}</code>{file.inventoryFileId && <span>{file.inventoryFileId} · {file.inventoryVersionId || 'Chưa gắn phiên bản'}</span>}{file.inventorySha256 && <details><summary>SHA-256 tệp trong hồ sơ kiểm kê</summary><code class="ae-hash">{file.inventorySha256}</code></details>}</li>)}</ul> : <p>Không xác định tệp tạo/sửa riêng cho lượt này. Xem nội dung và giới hạn đối chiếu.</p>}
+        </section>
+        <section class="ae-section ae-panel ae-limits" aria-labelledby="limits-heading"><h2 id="limits-heading">Giới hạn xác minh</h2><ul>{record.verificationLimits.map(note => <li>{note}</li>)}</ul></section>
+      </div>
+
+      <aside class="ae-source-panel" aria-labelledby="source-heading">
+        <h2 id="source-heading">Đối chiếu nguồn</h2>
+        <dl class="ae-source-list">
+          <dt>Prompt ID</dt><dd>{record.id}</dd>
+          <dt>Session ID</dt><dd><code>{record.source.sessionId}</code></dd>
+          <dt>Tệp JSONL gốc — lưu riêng</dt><dd><code>{record.source.logFilename}</code></dd>
+          <dt>Dòng user message</dt><dd>{record.source.jsonlLine1Based} <small>(đếm từ 1)</small></dd>
+          <dt>Vị trí byte</dt><dd>{record.source.byteOffset0Based} <small>(đếm từ 0)</small></dd>
+          <dt>Ngày truy xuất</dt><dd>{vietnamTime(record.retrievedAt)}</dd>
+          <dt>Ngày chuẩn bị bản công khai</dt><dd>{vietnamTime(record.preparedAt)}</dd>
+          <dt>Ngày công bố</dt><dd>{record.publishedAt ? vietnamTime(record.publishedAt) : 'Chưa công bố'}</dd>
+        </dl>
+        {record.responseSource?.responseOriginalLogLine && <p class="ae-muted">Phản hồi đối chiếu tại dòng {record.responseSource.responseOriginalLogLine} của cùng log nguồn.</p>}
+        <div class="ae-public-hash"><h3>SHA-256 JSON công khai</h3><code class="ae-hash">{recordHash}</code><a class="button secondary" href={evidencePath(`records/${record.slug}.json`)} download>Tải bản ghi JSON</a></div>
+        <details class="ae-private-hashes"><summary>Mã băm hồ sơ gốc riêng tư</summary><p>Đây là mã băm toàn bộ thông điệp user message, có thể bao gồm wrapper dẫn tệp hoặc biểu mẫu. Không dùng để khẳng định bản công khai có cùng nội dung byte.</p><code class="ae-hash">{record.source.originalPromptSha256}</code>{record.source.attachmentSha256.map(hash => <><p>SHA-256 tệp đính kèm gốc:</p><code class="ae-hash">{hash}</code></>)}</details>
+        <details class="ae-private-hashes"><summary>Thông tin đã lược bỏ</summary><p>{record.redactionCategories.length ? record.redactionCategories.join('; ') : 'Không có vị trí che trong các đoạn được chọn của bản ghi này.'}</p><p>Những phần nằm ngoài trích đoạn không thuộc bản công khai; bản gốc được giữ riêng.</p></details>
+        <a class="text-link" href={evidencePath('downloads/VERIFICATION_README.md')}>Đọc hướng dẫn xác minh →</a>
+      </aside>
+    </div>
+    <nav class="ae-neighbors" aria-label="Bản ghi theo thời gian"><div>{previous && <a href={evidencePath(`${previous.slug}/`)}>← {previous.id}<span>{previous.title}</span></a>}</div><div>{next && <a href={evidencePath(`${next.slug}/`)}>{next.id} →<span>{next.title}</span></a>}</div></nav>
+  </article>
+</Page>

@@ -1,0 +1,103 @@
+{
+  "createdAt": "2026-09-30T15:32:01.100Z",
+  "createdAtVietnam": "2026-09-30T22:32:01.100+07:00",
+  "groups": [
+    "C\u00f4ng vi\u1ec7c chung"
+  ],
+  "id": "PH-P0027",
+  "preparedAt": "2026-12-16T08:31:56+00:00",
+  "promptSegments": [
+    {
+      "isExcerpt": false,
+      "label": "Th\u00f4ng \u0111i\u1ec7p ng\u01b0\u1eddi d\u00f9ng",
+      "originalSegmentSha256": "c8870b00cd86ba995f500c7e7f60df84d8edd495f67640706c5e371e83dfb6d8",
+      "publicTextSha256": "c8870b00cd86ba995f500c7e7f60df84d8edd495f67640706c5e371e83dfb6d8",
+      "redactionCategories": [],
+      "sourceEnd": 718,
+      "sourceField": "prompt_verbatim",
+      "sourceStart": 0,
+      "text": "Trong website Astro hi\u1ec7n t\u1ea1i, s\u1eeda m\u1ee5c \u201cNh\u1eadt k\u00fd li\u00ean quan\u201d t\u1ea1i:\n\nsrc/pages/experiments/[id].astro\n\nY\u00eau c\u1ea7u:\n\n1. Ch\u1ec9 hi\u1ec3n th\u1ecb b\u00e0i journal c\u00f3:\n   - draft: false\n   - status: \"completed\"\n   - experimentIds ch\u1ee9a \u0111\u00fang ID c\u1ee7a th\u00ed nghi\u1ec7m hi\u1ec7n t\u1ea1i.\n2. So s\u00e1nh ID kh\u00f4ng ph\u00e2n bi\u1ec7t ch\u1eef hoa v\u00e0 ch\u1eef th\u01b0\u1eddng.\n3. S\u1eafp x\u1ebfp theo researchDate t\u1eeb m\u1edbi \u0111\u1ebfn c\u0169.\n4. Ch\u1ec9 hi\u1ec3n th\u1ecb t\u1ed1i \u0111a 3 b\u00e0i.\n5. Kh\u00f4ng hi\u1ec3n th\u1ecb li\u00ean k\u1ebft ho\u1eb7c s\u1ed1 l\u01b0\u1ee3ng c\u00e1c b\u00e0i c\u00f2n l\u1ea1i.\n6. N\u1ebfu kh\u00f4ng c\u00f3 b\u00e0i ph\u00f9 h\u1ee3p, gi\u1eef th\u00f4ng b\u00e1o:\r\n   \u201cCh\u01b0a c\u00f3 b\u00e0i nh\u1eadt k\u00fd li\u00ean quan.\u201d\n7. Kh\u00f4ng s\u1eeda n\u1ed9i dung c\u00e1c b\u00e0i journal v\u00e0 experiment.\n8. Kh\u00f4ng commit v\u00e0 ch\u01b0a push.\n\nSau khi s\u1eeda, ch\u1ea1y:\r\nnpm run check\r\nBASE\\_PATH=/ npm run build\r\ngit diff --check\n\nCu\u1ed1i c\u00f9ng b\u00e1o file \u0111\u00e3 s\u1eeda v\u00e0 k\u1ebft qu\u1ea3 ki\u1ec3m tra.\n"
+    }
+  ],
+  "publicationStatus": "published",
+  "publishedAt": "2026-12-16T11:46:19+00:00",
+  "purposeAnalysis": "L\u1ecdc nh\u1eadt k\u00fd li\u00ean quan tr\u00ean trang th\u00ed nghi\u1ec7m",
+  "redactionCategories": [
+    "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+  ],
+  "relatedFiles": [
+    {
+      "inventoryFileId": null,
+      "inventorySha256": null,
+      "inventoryVersionId": null,
+      "name": "MEMORY.md",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": null,
+      "inventorySha256": null,
+      "inventoryVersionId": null,
+      "name": "content.config.ts",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": null,
+      "inventorySha256": null,
+      "inventoryVersionId": null,
+      "name": "tn1.md",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    }
+  ],
+  "responseKind": "final",
+  "responseSegments": [
+    {
+      "isExcerpt": true,
+      "label": "Tr\u00edch ph\u1ea3n h\u1ed3i Codex trong h\u1ed3 s\u01a1 truy xu\u1ea5t",
+      "originalSegmentSha256": "50024f9ca55c9cbb2d42b9e3a402173274a1462a57488dda51791daec486a4cf",
+      "publicTextSha256": "7c7cedbbad3e64bae7d2a3d745975e2074122a1ce24a2908eb7ee4541f424288",
+      "redactionCategories": [
+        "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+      ],
+      "sourceEnd": 926,
+      "sourceField": "codex_response",
+      "sourceStart": 44,
+      "text": "\u0110\u00e3 s\u1eeda [src/pages/experiments/[id].astro]([\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]].astro:18).\n\nLogic m\u1edbi:\n\n- Ch\u1ec9 l\u1ea5y b\u00e0i `draft: false`, `status: \"completed\"`.\n- So s\u00e1nh `experimentIds` kh\u00f4ng ph\u00e2n bi\u1ec7t hoa/th\u01b0\u1eddng b\u1eb1ng ph\u00e9p so s\u00e1nh ch\u00ednh x\u00e1c.\n- S\u1eafp x\u1ebfp `researchDate` m\u1edbi nh\u1ea5t tr\u01b0\u1edbc.\n- Gi\u1edbi h\u1ea1n t\u1ed1i \u0111a 3 b\u00e0i.\n- Gi\u1eef nguy\u00ean th\u00f4ng b\u00e1o khi kh\u00f4ng c\u00f3 b\u00e0i ph\u00f9 h\u1ee3p.\n- Kh\u00f4ng th\u00eam li\u00ean k\u1ebft hay s\u1ed1 l\u01b0\u1ee3ng b\u00e0i c\u00f2n l\u1ea1i.\n\nK\u1ebft qu\u1ea3 ki\u1ec3m tra:\n\n- `npm run check`: \u0111\u1ea1t \u2014 0 errors, 0 warnings, 0 hints.\n- `BASE_PATH=/ npm run build`: \u0111\u1ea1t \u2014 build th\u00e0nh c\u00f4ng 53 trang.\n- `git diff --check`: ph\u00e1t hi\u1ec7n l\u1ed7i c\u00f3 s\u1eb5n ngo\u00e0i ph\u1ea1m vi:\n  - `src/content/experiments/tn1.md:91`: d\u00f2ng tr\u1eafng m\u1edbi cu\u1ed1i file.\n  - B\u00e0i journal ng\u00e0y `2026-09-15`: kho\u1ea3ng tr\u1eafng th\u1eeba t\u1ea1i d\u00f2ng 18.\n- Ki\u1ec3m tra ri\u00eang file \u0111\u00e3 s\u1eeda: \u0111\u1ea1t, kh\u00f4ng c\u00f3 l\u1ed7i whitespace.\n\nT\u00f4i kh\u00f4ng s\u1eeda c\u00e1c file n\u1ed9i dung tr\u00ean, kh\u00f4ng commit v\u00e0 kh\u00f4ng push.\n\n"
+    }
+  ],
+  "responseSource": {
+    "isSharedResponse": false,
+    "responseOriginalLogLine": 144,
+    "sharedContext": "",
+    "sourceLogFilename": "rollout-2026-09-30T14-52-37-01a0f2cd-a079-77d1-a3ae-70b01c6425bb.jsonl",
+    "sourcePromptId": "PH-P0027",
+    "sourceUserLine": 79
+  },
+  "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+  "slug": "ph-p0027",
+  "source": {
+    "attachmentSha256": [],
+    "byteOffset0Based": 188268,
+    "jsonlLine1Based": 79,
+    "logFilename": "rollout-2026-09-30T14-52-37-01a0f2cd-a079-77d1-a3ae-70b01c6425bb.jsonl",
+    "originalEvidenceManifestSha256": "021911adffb7b774979f46122275cd9ba8f4ca1d7f5c13b337882655bc081f4f",
+    "originalPromptSha256": "c8870b00cd86ba995f500c7e7f60df84d8edd495f67640706c5e371e83dfb6d8",
+    "sessionId": "01a0f2cd-a079-77d1-a3ae-70b01c6425bb"
+  },
+  "timeMetadataHistory": [
+    {
+      "after": "2026-12-16T11:46:19+00:00",
+      "before": null,
+      "changedAt": "2026-12-16T11:46:19+00:00",
+      "field": "publishedAt",
+      "reason": "C\u00f4ng b\u1ed1 b\u1ea3n \u0111\u00e3 \u0111\u01b0\u1ee3c ng\u01b0\u1eddi d\u00f9ng duy\u1ec7t; gi\u1eef nguy\u00ean to\u00e0n b\u1ed9 th\u1eddi gian ngu\u1ed3n.",
+      "sourceReference": "Ph\u00ea duy\u1ec7t c\u00f4ng b\u1ed1 trong phi\u00ean l\u00e0m vi\u1ec7c ng\u00e0y 16/12/2026."
+    }
+  ],
+  "timestampUTCOriginal": "2026-09-30T15:32:01.100Z",
+  "title": "L\u1ecdc nh\u1eadt k\u00fd li\u00ean quan tr\u00ean trang th\u00ed nghi\u1ec7m",
+  "verificationLimits": [
+    "\u0110\u00e2y l\u00e0 b\u1ea3n c\u00f4ng khai \u0111\u00e3 ch\u1ecdn l\u1ecdc v\u00e0 c\u00f3 th\u1ec3 l\u01b0\u1ee3c b\u1ecf th\u00f4ng tin ri\u00eang t\u01b0; b\u1ea3n g\u1ed1c \u0111\u01b0\u1ee3c gi\u1eef ri\u00eang.",
+    "Ph\u1ea3n h\u1ed3i Codex l\u00e0 n\u1ed9i dung l\u1ecbch s\u1eed, kh\u00f4ng ph\u1ea3i ki\u1ec3m th\u1eed \u0111\u01b0\u1ee3c th\u1ef1c hi\u1ec7n l\u1ea1i khi c\u00f4ng b\u1ed1.",
+    "SHA-256 th\u00f4ng \u0111i\u1ec7p g\u1ed1c d\u00f9ng \u0111\u1ec3 \u0111\u1ed1i chi\u1ebfu h\u1ed3 s\u01a1 ri\u00eang; kh\u00f4ng kh\u1eb3ng \u0111\u1ecbnh b\u1ea3n c\u00f4ng khai \u0111\u00e3 l\u01b0\u1ee3c b\u1ecf c\u00f3 c\u00f9ng n\u1ed9i dung byte."
+  ]
+}

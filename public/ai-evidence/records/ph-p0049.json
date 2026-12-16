@@ -1,0 +1,137 @@
+{
+  "createdAt": "2026-11-05T09:48:06.294Z",
+  "createdAtVietnam": "2026-11-05T16:48:06.294+07:00",
+  "groups": [
+    "Raspberry Pi",
+    "ATmega128"
+  ],
+  "id": "PH-P0049",
+  "preparedAt": "2026-12-16T08:31:56+00:00",
+  "promptSegments": [
+    {
+      "isExcerpt": true,
+      "label": "Tr\u00edch ph\u1ea7n giao th\u1ee9c RESULT; l\u01b0\u1ee3c b\u1ecf \u0111\u01b0\u1eddng d\u1eabn v\u00e0 l\u1ecbch s\u1eed ch\u01b0\u01a1ng tr\u00ecnh test tham chi\u1ebfu",
+      "originalSegmentSha256": "713b7ef6d56b4fee8e9951d3c76f819a1d803a45fce9dbe732c46137c5484882",
+      "publicTextSha256": "713b7ef6d56b4fee8e9951d3c76f819a1d803a45fce9dbe732c46137c5484882",
+      "redactionCategories": [],
+      "sourceEnd": 6835,
+      "sourceField": "attachment_verbatim",
+      "sourceStart": 6195,
+      "text": "## 8. Gi\u1eef nguy\u00ean giao th\u1ee9c RESULT v\u1edbi Raspberry Pi\r\n\r\n\u0110\u1ecbnh d\u1ea1ng:\r\n\r\n```text\r\nR,ph_x100,adc1,adc2,adc3,adc4,adc5,temp_x100,tds_ppm\r\n```\r\n\r\nV\u00ed d\u1ee5 minh h\u1ecda:\r\n\r\n```text\r\nR,652,545,546,544,545,545,2850,420\r\n```\r\n\r\nN\u1ebfu c\u1ea3m bi\u1ebfn kh\u00f4ng h\u1ee3p l\u1ec7, s\u1eed d\u1ee5ng `X` nh\u01b0 giao th\u1ee9c hi\u1ec7n t\u1ea1i.\r\n\r\nKi\u1ec3m tra:\r\n- `temperature_valid`.\r\n- `tds_valid`.\r\n- Vi\u1ec7c chuy\u1ec3n float sang `temp_x100`.\r\n- Kh\u00f4ng g\u1eedi s\u1ed1 0 do bi\u1ebfn ch\u01b0a kh\u1edfi t\u1ea1o.\r\n- Kh\u00f4ng reset k\u1ebft qu\u1ea3 tr\u01b0\u1edbc khi Pi l\u1ea5y RESULT.\r\n- Gi\u1edbi h\u1ea1n 60 k\u00fd t\u1ef1 v\u00e0 c\u01a1 ch\u1ebf ph\u00e2n m\u1ea3nh RF.\r\n- Parser Pi ti\u1ebfp t\u1ee5c nh\u1eadn \u0111\u00fang 7 ho\u1eb7c 9 tr\u01b0\u1eddng.\r\n\r\nKh\u00f4ng thay \u0111\u1ed5i `protocol.py`, `gui.py`, `radio.py` tr\u00ean Pi n\u1ebfu kh\u00f4ng th\u1ef1c s\u1ef1 c\u1ea7n thi\u1ebft.\r\n\r"
+    }
+  ],
+  "publicationStatus": "published",
+  "publishedAt": "2026-12-16T11:46:19+00:00",
+  "purposeAnalysis": "T\u00edch h\u1ee3p DS18B20 PC5 v\u00e0 TDS t\u1eeb ch\u01b0\u01a1ng tr\u00ecnh test \u0111\u00e3 \u0111\u01b0\u1ee3c ng\u01b0\u1eddi d\u00f9ng m\u00f4 t\u1ea3.",
+  "redactionCategories": [
+    "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+  ],
+  "relatedFiles": [
+    {
+      "inventoryFileId": "PH-F00023",
+      "inventorySha256": "293cdc32e0cd2c161b23fda83ceb038e250c92daf502d3c4b7e94a09c689cd4a",
+      "inventoryVersionId": "PH-V010",
+      "name": "1.c",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00037",
+      "inventorySha256": "01f303a5f3ca5a086256cb822c818a999e71cfeee97b71fd9f7f7b9d5460815f",
+      "inventoryVersionId": "PH-V010",
+      "name": "define.c",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00044",
+      "inventorySha256": "a852950434a7878fcd389f6f205c80e3ec2d24b35f6ccf022921b7ed3d2dd58c",
+      "inventoryVersionId": "PH-V010",
+      "name": "init.c",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00041",
+      "inventorySha256": "92c3115310ae978a4c818f1dc2cc63946e00e75b17410fd3a356f85f8ef15939",
+      "inventoryVersionId": "PH-V010",
+      "name": "ds18b20.c",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00033",
+      "inventorySha256": "86d0a24ee4cf281d22adfbde949cadaeabdb5a6bd325222159daa9f090016c17",
+      "inventoryVersionId": "PH-V010",
+      "name": "1.prj",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00030",
+      "inventorySha256": "41486646e11bf3d065cafda8e14cc3bc7e63f7c8d7f03491f8a5e7fc1eddc9ae",
+      "inventoryVersionId": "PH-V010",
+      "name": "1.cwp",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00115",
+      "inventorySha256": "a655cada50465bafc370ec9111b7966224415b16b5fd75dcb4307854cd99241a",
+      "inventoryVersionId": "PH-V010",
+      "name": "1_pc5_codevision_1wire_tds_candidate.hex",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    }
+  ],
+  "responseKind": "final",
+  "responseSegments": [
+    {
+      "isExcerpt": true,
+      "label": "Tr\u00edch ph\u1ea3n h\u1ed3i Codex trong h\u1ed3 s\u01a1 truy xu\u1ea5t",
+      "originalSegmentSha256": "6b8b794594d3ec619968c5d9219027e00b7552ccaf2c62de4d9d532c4a5e08bc",
+      "publicTextSha256": "d67a0e1981b76276243675041257549912f29744b354610d0d204366ee2fbe66",
+      "redactionCategories": [
+        "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+      ],
+      "sourceEnd": 1446,
+      "sourceField": "codex_response",
+      "sourceStart": 45,
+      "text": "\u0110\u00e3 t\u00edch h\u1ee3p DS18B20 tr\u00ean PC5 theo ch\u01b0\u01a1ng tr\u00ecnh test D1, gi\u1eef state machine non-blocking v\u00e0 Build All th\u00e0nh c\u00f4ng. Kh\u00f4ng n\u1ea1p MCU, kh\u00f4ng restart Pi.\n\n## K\u1ebft qu\u1ea3 t\u00edch h\u1ee3p\n\n1. DS18B20 \u0111\u00e3 chuy\u1ec3n sang PC5\n\nC\u1ea5u h\u00ecnh production:\n\n- [1.prj]([\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]`Use1Wire=1`\n- `1WirePort=2` t\u01b0\u01a1ng \u1ee9ng PORTC\n- `1WireBit=5`\n- [1.cwp]([\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]\n- Assembly x\u00e1c nh\u1eadn:\n  - `__w1_port=0x15`, ch\u00ednh l\u00e0 PORTC\n  - `__w1_bit=0x05`\n\nPC5 \u0111\u01b0\u1ee3c kh\u1edfi t\u1ea1o input, pull-up n\u1ed9i t\u1eaft t\u1ea1i [init.c]([\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]\n\n```c\nDDRC.5 = 0;\nPORTC.5 = 0;\n```\n\nS\u1eed d\u1ee5ng \u0111i\u1ec7n tr\u1edf k\u00e9o l\u00ean ngo\u00e0i 2,2 k\u03a9 nh\u01b0 ch\u01b0\u01a1ng tr\u00ecnh test.\n\n2. Xung \u0111\u1ed9t PC5 \u0111\u00e3 \u0111\u01b0\u1ee3c x\u1eed l\u00fd\n\nTr\u01b0\u1edbc \u0111\u00e2y ch\u1ec9 [init.c]([\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]\n\nKh\u00f4ng thay \u0111\u1ed5i:\n\n- PC0\u2013PC3: TC1\u2013TC4\n- PC4: WATER FULL\n- PC7: BT1\n\n`motor.c` ch\u1ec9 c\u1ea5u h\u00ecnh PC0\u2013PC4 v\u00e0 PC7, kh\u00f4ng ghi PC5. Kh\u00f4ng c\u00f3 ghi nguy\u00ean thanh ghi DDRC/PORTC n\u00e0o kh\u00e1c trong qu\u00e1 tr\u00ecnh ch\u1ea1y ngo\u00e0i `init.c`; th\u01b0 vi\u1ec7n 1-Wire ch\u1ec9 chuy\u1ec3n DDRC5 theo \u0111\u00fang giao th\u1ee9c open-drain.\n\n3. \u0110\u1ed1i chi\u1ebfu ch\u01b0\u01a1ng tr\u00ecnh test D1\n\n\u0110\u00e3 \u0111\u1ecdc tr\u1ef1c ti\u1ebfp [1.c test D1]([\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]\n\n- `Use1Wire=1`\n- PORTC bit 5\n- `w1_init()`\n- `ds18b20_init(0,-10,80,DS18B20_10BIT_RES)`\n- `ds18b20_temperature(0)`\n- TDS ADC0, 30 m\u1eabu, median v\u00e0 c\u00f9ng c\u00f4ng th\u1ee9c DFRobot."
+    }
+  ],
+  "responseSource": {
+    "isSharedResponse": true,
+    "responseOriginalLogLine": 1157,
+    "sharedContext": "Ph\u1ea3n h\u1ed3i \u0111\u01b0\u1ee3c ghi sau PH-P0050, l\u00e0 l\u01b0\u1ee3t b\u1ed5 sung th\u00f4ng tin cho c\u00f9ng y\u00eau c\u1ea7u t\u00edch h\u1ee3p c\u1ea3m bi\u1ebfn. N\u1ed9i dung PH-P0050 ch\u1ec9 d\u1eabn th\u01b0 m\u1ee5c ri\u00eang n\u00ean kh\u00f4ng \u0111\u01b0a v\u00e0o b\u1ea3n c\u00f4ng khai.",
+    "sourceLogFilename": "rollout-2026-11-05T03-51-23-01a1a9d5-2f27-77d3-ad74-40164e2ce4e2.jsonl",
+    "sourcePromptId": "PH-P0050",
+    "sourceUserLine": 948
+  },
+  "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+  "slug": "ph-p0049",
+  "source": {
+    "attachmentSha256": [
+      "3642c43654ab49f080082076b305c54e806938d0a96f315f57cd2f96a827d6f9"
+    ],
+    "byteOffset0Based": 2529843,
+    "jsonlLine1Based": 890,
+    "logFilename": "rollout-2026-11-05T03-51-23-01a1a9d5-2f27-77d3-ad74-40164e2ce4e2.jsonl",
+    "originalEvidenceManifestSha256": "021911adffb7b774979f46122275cd9ba8f4ca1d7f5c13b337882655bc081f4f",
+    "originalPromptSha256": "c7390e512e76173daf6f946c883b0b228e2969d8fca156d822d9c09d4740bb3e",
+    "sessionId": "01a1a9d5-2f27-77d3-ad74-40164e2ce4e2"
+  },
+  "timeMetadataHistory": [
+    {
+      "after": "2026-12-16T11:46:19+00:00",
+      "before": null,
+      "changedAt": "2026-12-16T11:46:19+00:00",
+      "field": "publishedAt",
+      "reason": "C\u00f4ng b\u1ed1 b\u1ea3n \u0111\u00e3 \u0111\u01b0\u1ee3c ng\u01b0\u1eddi d\u00f9ng duy\u1ec7t; gi\u1eef nguy\u00ean to\u00e0n b\u1ed9 th\u1eddi gian ngu\u1ed3n.",
+      "sourceReference": "Ph\u00ea duy\u1ec7t c\u00f4ng b\u1ed1 trong phi\u00ean l\u00e0m vi\u1ec7c ng\u00e0y 16/12/2026."
+    }
+  ],
+  "timestampUTCOriginal": "2026-11-05T09:48:06.294Z",
+  "title": "T\u00edch h\u1ee3p c\u1ea3m bi\u1ebfn nhi\u1ec7t \u0111\u1ed9 tr\u00ean PC5",
+  "verificationLimits": [
+    "\u0110\u00e2y l\u00e0 b\u1ea3n c\u00f4ng khai \u0111\u00e3 ch\u1ecdn l\u1ecdc v\u00e0 c\u00f3 th\u1ec3 l\u01b0\u1ee3c b\u1ecf th\u00f4ng tin ri\u00eang t\u01b0; b\u1ea3n g\u1ed1c \u0111\u01b0\u1ee3c gi\u1eef ri\u00eang.",
+    "Ph\u1ea3n h\u1ed3i Codex l\u00e0 n\u1ed9i dung l\u1ecbch s\u1eed, kh\u00f4ng ph\u1ea3i ki\u1ec3m th\u1eed \u0111\u01b0\u1ee3c th\u1ef1c hi\u1ec7n l\u1ea1i khi c\u00f4ng b\u1ed1.",
+    "SHA-256 th\u00f4ng \u0111i\u1ec7p g\u1ed1c d\u00f9ng \u0111\u1ec3 \u0111\u1ed1i chi\u1ebfu h\u1ed3 s\u01a1 ri\u00eang; kh\u00f4ng kh\u1eb3ng \u0111\u1ecbnh b\u1ea3n c\u00f4ng khai \u0111\u00e3 l\u01b0\u1ee3c b\u1ecf c\u00f3 c\u00f9ng n\u1ed9i dung byte.",
+    "Th\u1eddi gian g\u1ed1c l\u00e0 th\u1eddi \u0111i\u1ec3m user message d\u1eabn t\u1ec7p \u0111\u00ednh k\u00e8m trong JSONL. N\u1ed9i dung tr\u00edch l\u1ea5y t\u1eeb b\u1ea3n t\u1ec7p c\u00f2n l\u01b0u l\u00fac truy xu\u1ea5t; ch\u01b0a x\u00e1c nh\u1eadn t\u1ec7p kh\u00f4ng b\u1ecb s\u1eeda sau l\u1ea7n g\u1eedi.",
+    "K\u1ebft qu\u1ea3 build/HEX kh\u00f4ng t\u1ef1 ch\u1ee9ng minh n\u1ed9i dung Flash ho\u1eb7c ho\u1ea1t \u0111\u1ed9ng th\u1ef1c t\u1ebf c\u1ee7a ATmega128.",
+    "Ph\u1ea3n h\u1ed3i \u0111\u01b0\u1ee3c ghi sau PH-P0050, l\u00e0 l\u01b0\u1ee3t b\u1ed5 sung th\u00f4ng tin cho c\u00f9ng y\u00eau c\u1ea7u t\u00edch h\u1ee3p c\u1ea3m bi\u1ebfn. N\u1ed9i dung PH-P0050 ch\u1ec9 d\u1eabn th\u01b0 m\u1ee5c ri\u00eang n\u00ean kh\u00f4ng \u0111\u01b0a v\u00e0o b\u1ea3n c\u00f4ng khai. Kh\u00f4ng g\u00e1n ph\u1ea3n h\u1ed3i n\u00e0y l\u00e0 final ri\u00eang ngay sau prompt \u0111ang xem."
+  ]
+}

@@ -1,0 +1,3 @@
+# Keep public evidence byte-for-byte, including quoted CSV line endings.
+/public/ai-evidence/** -text
+/public/ai-evidence/**/*.pdf binary

@@ -1,0 +1,97 @@
+{
+  "createdAt": "2026-10-28T10:16:24.640Z",
+  "createdAtVietnam": "2026-10-28T17:16:24.640+07:00",
+  "groups": [
+    "ATmega128"
+  ],
+  "id": "PH-P0041",
+  "preparedAt": "2026-12-16T08:31:56+00:00",
+  "promptSegments": [
+    {
+      "isExcerpt": true,
+      "label": "Tr\u00edch \u0111\u00fang gi\u00e1 tr\u1ecb answer do ng\u01b0\u1eddi d\u00f9ng g\u1eedi; c\u00e2u h\u1ecfi bi\u1ec3u m\u1eabu do Codex \u0111\u1eb7t",
+      "originalSegmentSha256": "eca10dbb9f41049a6a3ee09cb15df55f1923dacfb26094f81bac8579dbd11f8a",
+      "publicTextSha256": "eca10dbb9f41049a6a3ee09cb15df55f1923dacfb26094f81bac8579dbd11f8a",
+      "redactionCategories": [],
+      "sourceEnd": 305,
+      "sourceField": "prompt_verbatim",
+      "sourceStart": 299,
+      "text": "1 ph\u00fat"
+    }
+  ],
+  "publicationStatus": "published",
+  "publishedAt": "2026-12-16T11:46:19+00:00",
+  "purposeAnalysis": "Tr\u1ea3 l\u1eddi gi\u1edbi h\u1ea1n ch\u1edd l\u00e0 1 ph\u00fat; ch\u1ec9 gi\u00e1 tr\u1ecb answer do ng\u01b0\u1eddi d\u00f9ng nh\u1eadp.",
+  "redactionCategories": [
+    "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+  ],
+  "relatedFiles": [
+    {
+      "inventoryFileId": "PH-F00037",
+      "inventorySha256": "01f303a5f3ca5a086256cb822c818a999e71cfeee97b71fd9f7f7b9d5460815f",
+      "inventoryVersionId": "PH-V010",
+      "name": "define.c",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    },
+    {
+      "inventoryFileId": "PH-F00118",
+      "inventorySha256": "77a7a78bc3ce36feceafee0883a61078da776effbbb894fdc3d407ae1700cad5",
+      "inventoryVersionId": "PH-V010",
+      "name": "1_water_timeout_60s.hex",
+      "relation": "T\u00ean t\u1ec7p Codex b\u00e1o s\u1eeda/t\u1ea1o ho\u1eb7c nh\u1eafc trong l\u01b0\u1ee3t; b\u1ea3n ki\u1ec3m k\u00ea c\u00f3 th\u1ec3 thu\u1ed9c c\u1ea3i ti\u1ebfn sau."
+    }
+  ],
+  "responseKind": "final",
+  "responseSegments": [
+    {
+      "isExcerpt": true,
+      "label": "Tr\u00edch ph\u1ea3n h\u1ed3i Codex trong h\u1ed3 s\u01a1 truy xu\u1ea5t",
+      "originalSegmentSha256": "0b09789fa33aee9d02c5ad2a557b6c0a83b3f66dcd90a6504d9027998c982fe8",
+      "publicTextSha256": "eb5f24cafcc61f57fb47d0a39e3b10e05ec849038bd4c1d273bb935adf92dff8",
+      "redactionCategories": [
+        "\u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N"
+      ],
+      "sourceEnd": 440,
+      "sourceField": "codex_response",
+      "sourceStart": 44,
+      "text": "\u0110\u00e3 t\u0103ng th\u1eddi gian ch\u1edd b\u01a1m t\u1eeb **20 l\u00ean 60 gi\u00e2y** t\u1ea1i [03/define.c:64]([\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]\n\n- C\u1ea3m bi\u1ebfn b\u00e1o \u0111\u1ea7y th\u00ec b\u01a1m d\u1eebng ngay; qu\u00e1 60 gi\u00e2y ch\u01b0a \u0111\u1ea7y v\u1eabn d\u1eebng v\u00e0 b\u00e1o l\u1ed7i.\n- Bi\u00ean d\u1ecbch CodeVisionAVR th\u00e0nh c\u00f4ng: **0 l\u1ed7i, 0 c\u1ea3nh b\u00e1o**.\n- HEX m\u1edbi: [1_water_timeout_60s.hex]([\u0110\u00c3 CHE: \u0110\u01af\u1edcNG D\u1eaaN C\u00c1 NH\u00c2N]\n\nCh\u01b0a n\u1ea1p chip ho\u1eb7c ki\u1ec3m th\u1eed tr\u00ean ph\u1ea7n c\u1ee9ng.\n\n"
+    }
+  ],
+  "responseSource": {
+    "isSharedResponse": false,
+    "responseOriginalLogLine": 154,
+    "sharedContext": "",
+    "sourceLogFilename": "rollout-2026-10-28T10-07-57-01a181fb-1158-7c93-b678-0ca9ff68c2cf.jsonl",
+    "sourcePromptId": "PH-P0041",
+    "sourceUserLine": 83
+  },
+  "retrievedAt": "2026-12-16T06:58:03.370898+00:00",
+  "slug": "ph-p0041",
+  "source": {
+    "attachmentSha256": [],
+    "byteOffset0Based": 327363,
+    "jsonlLine1Based": 83,
+    "logFilename": "rollout-2026-10-28T10-07-57-01a181fb-1158-7c93-b678-0ca9ff68c2cf.jsonl",
+    "originalEvidenceManifestSha256": "021911adffb7b774979f46122275cd9ba8f4ca1d7f5c13b337882655bc081f4f",
+    "originalPromptSha256": "0af8ee6b737370bc46d2ef5b270e5649aafef313c518eb65db45d4052ebf7d1e",
+    "sessionId": "01a181fb-1158-7c93-b678-0ca9ff68c2cf"
+  },
+  "timeMetadataHistory": [
+    {
+      "after": "2026-12-16T11:46:19+00:00",
+      "before": null,
+      "changedAt": "2026-12-16T11:46:19+00:00",
+      "field": "publishedAt",
+      "reason": "C\u00f4ng b\u1ed1 b\u1ea3n \u0111\u00e3 \u0111\u01b0\u1ee3c ng\u01b0\u1eddi d\u00f9ng duy\u1ec7t; gi\u1eef nguy\u00ean to\u00e0n b\u1ed9 th\u1eddi gian ngu\u1ed3n.",
+      "sourceReference": "Ph\u00ea duy\u1ec7t c\u00f4ng b\u1ed1 trong phi\u00ean l\u00e0m vi\u1ec7c ng\u00e0y 16/12/2026."
+    }
+  ],
+  "timestampUTCOriginal": "2026-10-28T10:16:24.640Z",
+  "title": "Ch\u1ed1t gi\u1edbi h\u1ea1n ch\u1edd b\u01a1m l\u00e0 m\u1ed9t ph\u00fat",
+  "verificationLimits": [
+    "\u0110\u00e2y l\u00e0 b\u1ea3n c\u00f4ng khai \u0111\u00e3 ch\u1ecdn l\u1ecdc v\u00e0 c\u00f3 th\u1ec3 l\u01b0\u1ee3c b\u1ecf th\u00f4ng tin ri\u00eang t\u01b0; b\u1ea3n g\u1ed1c \u0111\u01b0\u1ee3c gi\u1eef ri\u00eang.",
+    "Ph\u1ea3n h\u1ed3i Codex l\u00e0 n\u1ed9i dung l\u1ecbch s\u1eed, kh\u00f4ng ph\u1ea3i ki\u1ec3m th\u1eed \u0111\u01b0\u1ee3c th\u1ef1c hi\u1ec7n l\u1ea1i khi c\u00f4ng b\u1ed1.",
+    "SHA-256 th\u00f4ng \u0111i\u1ec7p g\u1ed1c d\u00f9ng \u0111\u1ec3 \u0111\u1ed1i chi\u1ebfu h\u1ed3 s\u01a1 ri\u00eang; kh\u00f4ng kh\u1eb3ng \u0111\u1ecbnh b\u1ea3n c\u00f4ng khai \u0111\u00e3 l\u01b0\u1ee3c b\u1ecf c\u00f3 c\u00f9ng n\u1ed9i dung byte.",
+    "K\u1ebft qu\u1ea3 build/HEX kh\u00f4ng t\u1ef1 ch\u1ee9ng minh n\u1ed9i dung Flash ho\u1eb7c ho\u1ea1t \u0111\u1ed9ng th\u1ef1c t\u1ebf c\u1ee7a ATmega128."
+  ]
+}
